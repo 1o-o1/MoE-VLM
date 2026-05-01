@@ -1,0 +1,177 @@
+{
+  "results\\mask_sweep\\mask_17_chair_v2.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.0721,
+    "intervention_chair_i": 0.06126666666666666,
+    "delta_chair_i_abs": -0.01083333333333334,
+    "delta_chair_i_abs_ci95": [
+      -0.021837500000000003,
+      -0.002333333333333333
+    ],
+    "delta_chair_i_rel_pct": -15.025427646786882,
+    "delta_chair_i_rel_ci95_pct": [
+      -28.10182067706694,
+      -3.5502118082690908
+    ],
+    "baseline_chair_s": 0.138,
+    "intervention_chair_s": 0.122,
+    "delta_chair_s_abs": -0.016000000000000014,
+    "delta_chair_s_abs_ci95": [
+      -0.032,
+      -0.0020000000000000018
+    ],
+    "delta_chair_s_rel_pct": -11.594202898550735,
+    "n_fixed": 12,
+    "n_fixed_ci95": [
+      6,
+      20
+    ],
+    "n_broken": 4,
+    "n_broken_ci95": [
+      1,
+      8
+    ],
+    "net_fix_minus_break": 8,
+    "mcnemar_p_two_sided": 0.076812744140625
+  },
+  "results\\mask_sweep\\mask_47_chair_v2.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.0721,
+    "intervention_chair_i": 0.06543333333333333,
+    "delta_chair_i_abs": -0.006666666666666668,
+    "delta_chair_i_abs_ci95": [
+      -0.016900833333333323,
+      0.0034666666666666596
+    ],
+    "delta_chair_i_rel_pct": -9.246417013407306,
+    "delta_chair_i_rel_ci95_pct": [
+      -21.878205803463675,
+      4.9423664802440115
+    ],
+    "baseline_chair_s": 0.138,
+    "intervention_chair_s": 0.124,
+    "delta_chair_s_abs": -0.014000000000000012,
+    "delta_chair_s_abs_ci95": [
+      -0.030000000000000013,
+      0.0020000000000000018
+    ],
+    "delta_chair_s_rel_pct": -10.144927536231892,
+    "n_fixed": 12,
+    "n_fixed_ci95": [
+      6,
+      19
+    ],
+    "n_broken": 5,
+    "n_broken_ci95": [
+      1,
+      10
+    ],
+    "net_fix_minus_break": 7,
+    "mcnemar_p_two_sided": 0.143463134765625
+  },
+  "results\\mask_sweep\\mask_4_17_47_chair_v2.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.0721,
+    "intervention_chair_i": 0.0668,
+    "delta_chair_i_abs": -0.005299999999999999,
+    "delta_chair_i_abs_ci95": [
+      -0.015001666666666686,
+      0.0035341666666666794
+    ],
+    "delta_chair_i_rel_pct": -7.350901525658807,
+    "delta_chair_i_rel_ci95_pct": [
+      -19.36998228661659,
+      5.169489666836853
+    ],
+    "baseline_chair_s": 0.138,
+    "intervention_chair_s": 0.13,
+    "delta_chair_s_abs": -0.008000000000000007,
+    "delta_chair_s_abs_ci95": [
+      -0.023999999999999994,
+      0.007999999999999993
+    ],
+    "delta_chair_s_rel_pct": -5.797101449275368,
+    "n_fixed": 10,
+    "n_fixed_ci95": [
+      4,
+      17
+    ],
+    "n_broken": 6,
+    "n_broken_ci95": [
+      2,
+      11
+    ],
+    "net_fix_minus_break": 4,
+    "mcnemar_p_two_sided": 0.454498291015625
+  },
+  "results\\mask_sweep\\mask_4_chair_v2.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.0721,
+    "intervention_chair_i": 0.07096666666666665,
+    "delta_chair_i_abs": -0.0011333333333333473,
+    "delta_chair_i_abs_ci95": [
+      -0.01133666666666668,
+      0.00873583333333334
+    ],
+    "delta_chair_i_rel_pct": -1.5718908922792614,
+    "delta_chair_i_rel_ci95_pct": [
+      -15.443022214173226,
+      13.009774740013984
+    ],
+    "baseline_chair_s": 0.138,
+    "intervention_chair_s": 0.134,
+    "delta_chair_s_abs": -0.0040000000000000036,
+    "delta_chair_s_abs_ci95": [
+      -0.01999999999999999,
+      0.01200000000000001
+    ],
+    "delta_chair_s_rel_pct": -2.898550724637684,
+    "n_fixed": 10,
+    "n_fixed_ci95": [
+      4,
+      17
+    ],
+    "n_broken": 8,
+    "n_broken_ci95": [
+      3,
+      14
+    ],
+    "net_fix_minus_break": 2,
+    "mcnemar_p_two_sided": 0.8145294189453125
+  },
+  "results\\mask_sweep\\mask_baseline_chair_v2.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.0721,
+    "intervention_chair_i": 0.0721,
+    "delta_chair_i_abs": 0.0,
+    "delta_chair_i_abs_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_chair_i_rel_pct": 0.0,
+    "delta_chair_i_rel_ci95_pct": [
+      0.0,
+      0.0
+    ],
+    "baseline_chair_s": 0.138,
+    "intervention_chair_s": 0.138,
+    "delta_chair_s_abs": 0.0,
+    "delta_chair_s_abs_ci95": [
+      0.0,
+      0.0
+    ],
+    "delta_chair_s_rel_pct": 0.0,
+    "n_fixed": 0,
+    "n_fixed_ci95": [
+      0,
+      0
+    ],
+    "n_broken": 0,
+    "n_broken_ci95": [
+      0,
+      0
+    ],
+    "net_fix_minus_break": 0,
+    "mcnemar_p_two_sided": 1.0
+  }
+}

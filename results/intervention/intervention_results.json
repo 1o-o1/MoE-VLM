@@ -1,0 +1,17 @@
+{
+  "baseline_mean_chair_i": 0.4622395833333333,
+  "intervention_mean_chair_i": 0.38567708333333334,
+  "scale_factor": 0.2,
+  "target_experts": [
+    47,
+    4,
+    21,
+    1
+  ],
+  "n_images": 64,
+  "focus_hallucinated": true,
+  "n_fixed": 15,
+  "n_broken": 2,
+  "n_improved": 21,
+  "n_worsened": 6
+}

@@ -1,0 +1,37 @@
+{
+  "results\\random_null\\set_04.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.07143333333333333,
+    "intervention_chair_i": 0.06613333333333332,
+    "delta_chair_i_abs": -0.005300000000000013,
+    "delta_chair_i_abs_ci95": [
+      -0.016401666666666672,
+      0.006433333333333333
+    ],
+    "delta_chair_i_rel_pct": -7.41950536630893,
+    "delta_chair_i_rel_ci95_pct": [
+      -21.914337583132102,
+      10.266590384256752
+    ],
+    "baseline_chair_s": 0.142,
+    "intervention_chair_s": 0.132,
+    "delta_chair_s_abs": -0.009999999999999981,
+    "delta_chair_s_abs_ci95": [
+      -0.03,
+      0.010000000000000009
+    ],
+    "delta_chair_s_rel_pct": -7.0422535211267485,
+    "n_fixed": 16,
+    "n_fixed_ci95": [
+      9,
+      24
+    ],
+    "n_broken": 11,
+    "n_broken_ci95": [
+      5,
+      18
+    ],
+    "net_fix_minus_break": 5,
+    "mcnemar_p_two_sided": 0.44206833839416504
+  }
+}

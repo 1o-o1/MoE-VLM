@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<title>Routing-probe trace — per-token mechanism</title>
+<style>
+body{font-family:Arial,Helvetica,sans-serif;margin:18px;max-width:1500px;color:#222}
+h1{margin-bottom:6px;font-size:1.4em}
+sup{font-size:0.7em}
+</style>
+</head><body>
+
+<h1>Routing-probe trace — what does the probe-conditional intervention actually look at?</h1>
+
+
+<div style="background:#1c1c2e;color:#e0e0e6;padding:14px 16px;border-radius:6px;margin-bottom:14px">
+  <h2 style="color:white;margin:0 0 6px 0;font-size:1.2em">Per-token routing-probe trace</h2>
+  <div style="font-size:0.9em;color:#bbbbcc">
+    Each token in the BASELINE caption is colour-coded by its hallucination
+    probability under the gate-vector probe trained on raw router logits
+    (AUROC holdout = 0.779, 5-fold CV = 0.814). Tokens with
+    score ≥ 0.5 (★) are the ones that the probe-conditional intervention would
+    suppress at the final MoE layer. Hover for the exact score.
+  </div>
+  <div style="margin-top:8px;font-size:0.85em">
+    score &lt; 0.20:&nbsp; <span style="background:transparent;border:1px solid #888;padding:1px 5px;border-radius:3px">low</span>
+    &nbsp;0.20–0.40: <span style="background:#bdc3c7;padding:1px 5px;border-radius:3px">grey</span>
+    &nbsp;0.40–0.60: <span style="background:#f1c40f;padding:1px 5px;border-radius:3px">yellow</span>
+    &nbsp;0.60–0.80: <span style="background:#e67e22;color:white;padding:1px 5px;border-radius:3px">orange</span>
+    &nbsp;≥ 0.80: <span style="background:#c0392b;color:white;padding:1px 5px;border-radius:3px">red (★ above threshold)</span>
+  </div>
+</div>
+
+
+<div style="border:1px solid #ddd;border-radius:6px;padding:12px;margin:12px 0;background:#fafafa">
+  <div style="display:flex;gap:14px;align-items:flex-start">
+    <div style="flex-shrink:0">
+      <img src="images/COCO_val2014_000000184791.jpg" style="max-width:280px;max-height:200px;border-radius:4px"
+           onerror="this.style.display='none'"/>
+      <div style="font-size:0.75em;color:#666;margin-top:4px">tier B · img_id=184791</div>
+      <div style="font-size:0.7em;color:#888">GT: bowl, orange</div>
+    </div>
+    <div style="flex:1;min-width:0">
+      <div style="background:#fff;padding:8px 10px;border-radius:4px;margin-bottom:6px">
+        <div style="font-size:0.8em;color:#666;font-weight:bold">
+          BASELINE caption (CHAIR-i=0.50)
+          &nbsp;·&nbsp; per-token probe score on RAW LOGITS
+        </div>
+        <div style="margin-top:6px;font-size:0.95em;line-height:2.0"><span title="score=0.014" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">A<sup style="font-size:0.65em;opacity:0.85">0.01</sup></span> <span title="score=0.260" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">painting<sup style="font-size:0.65em;opacity:0.85">0.26</sup></span> <span title="score=0.079" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">of<sup style="font-size:0.65em;opacity:0.85">0.08</sup></span> <span title="score=0.154" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.15</sup></span> <span title="score=0.058" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">table<sup style="font-size:0.65em;opacity:0.85">0.06</sup></span> <span title="score=0.200" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">with<sup style="font-size:0.65em;opacity:0.85">0.20</sup></span> <span title="score=0.405" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">oranges<sup style="font-size:0.65em;opacity:0.85">0.40</sup></span> <span title="score=0.157" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">and<sup style="font-size:0.65em;opacity:0.85">0.16</sup></span> <span title="score=0.611 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.61★</sup></span> <span title="score=0.539 (suppressed)" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">pitcher<sup style="font-size:0.65em;opacity:0.85">0.54★</sup></span> <span title="score=0.092" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">of<sup style="font-size:0.65em;opacity:0.85">0.09</sup></span> <span title="score=0.761 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">water.<sup style="font-size:0.65em;opacity:0.85">0.76★</sup></span></div>
+        <div style="font-size:0.7em;color:#888;margin-top:4px">
+          3 / 12 tokens have probe score ≥ 0.5
+        </div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:4px">
+        <tbody>
+          <tr>
+            <td style="vertical-align:top;padding:8px;border-right:1px solid #ddd;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">SOFT α=0.3 (blanket)
+                &nbsp;·&nbsp; CHAIR-i=0.67</div>
+              <div style="font-size:0.9em;margin-top:4px">A painting of a vase with oranges and a candle on a table.</div>
+              <div style='font-size:0.75em;color:#c0392b;margin-top:4px'>hallucinated: vase, table.</div>
+            </td>
+            <td style="vertical-align:top;padding:8px;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">PROBE-CONDITIONAL α=0.3 thr=0.5
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A painting of oranges and a pitcher of water is displayed on a wall.</div>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<div style="border:1px solid #ddd;border-radius:6px;padding:12px;margin:12px 0;background:#fafafa">
+  <div style="display:flex;gap:14px;align-items:flex-start">
+    <div style="flex-shrink:0">
+      <img src="images/COCO_val2014_000000222564.jpg" style="max-width:280px;max-height:200px;border-radius:4px"
+           onerror="this.style.display='none'"/>
+      <div style="font-size:0.75em;color:#666;margin-top:4px">tier B · img_id=222564</div>
+      <div style="font-size:0.7em;color:#888">GT: bottle, dining table, microwave, oven, person</div>
+    </div>
+    <div style="flex:1;min-width:0">
+      <div style="background:#fff;padding:8px 10px;border-radius:4px;margin-bottom:6px">
+        <div style="font-size:0.8em;color:#666;font-weight:bold">
+          BASELINE caption (CHAIR-i=0.33)
+          &nbsp;·&nbsp; per-token probe score on RAW LOGITS
+        </div>
+        <div style="margin-top:6px;font-size:0.95em;line-height:2.0"><span title="score=0.014" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">A<sup style="font-size:0.65em;opacity:0.85">0.01</sup></span> <span title="score=0.023" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">man<sup style="font-size:0.65em;opacity:0.85">0.02</sup></span> <span title="score=0.010" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">in<sup style="font-size:0.65em;opacity:0.85">0.01</sup></span> <span title="score=0.211" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.21</sup></span> <span title="score=0.610 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">white<sup style="font-size:0.65em;opacity:0.85">0.61★</sup></span> <span title="score=0.711 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">shirt<sup style="font-size:0.65em;opacity:0.85">0.71★</sup></span> <span title="score=0.006" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">is<sup style="font-size:0.65em;opacity:0.85">0.01</sup></span> <span title="score=0.144" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">cooking<sup style="font-size:0.65em;opacity:0.85">0.14</sup></span> <span title="score=0.090" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">in<sup style="font-size:0.65em;opacity:0.85">0.09</sup></span> <span title="score=0.500" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.50</sup></span> <span title="score=0.428" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">kitchen<sup style="font-size:0.65em;opacity:0.85">0.43</sup></span> <span title="score=0.825 (suppressed)" style="background:#c0392b;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">with<sup style="font-size:0.65em;opacity:0.85">0.82★</sup></span> <span title="score=0.915 (suppressed)" style="background:#c0392b;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.91★</sup></span> <span title="score=0.278" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">silver<sup style="font-size:0.65em;opacity:0.85">0.28</sup></span> <span title="score=0.347" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">oven<sup style="font-size:0.65em;opacity:0.85">0.35</sup></span> <span title="score=0.407" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">and<sup style="font-size:0.65em;opacity:0.85">0.41</sup></span> <span title="score=0.767 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.77★</sup></span> <span title="score=0.183" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">silver<sup style="font-size:0.65em;opacity:0.85">0.18</sup></span> <span title="score=0.978 (suppressed)" style="background:#c0392b;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">sink.<sup style="font-size:0.65em;opacity:0.85">0.98★</sup></span></div>
+        <div style="font-size:0.7em;color:#888;margin-top:4px">
+          6 / 19 tokens have probe score ≥ 0.5
+        </div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:4px">
+        <tbody>
+          <tr>
+            <td style="vertical-align:top;padding:8px;border-right:1px solid #ddd;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">SOFT α=0.3 (blanket)
+                &nbsp;·&nbsp; CHAIR-i=0.25</div>
+              <div style="font-size:0.9em;margin-top:4px">A man in a white shirt is cooking in a kitchen with a silver oven and a toaster oven.</div>
+              <div style='font-size:0.75em;color:#c0392b;margin-top:4px'>hallucinated: toaster</div>
+            </td>
+            <td style="vertical-align:top;padding:8px;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">PROBE-CONDITIONAL α=0.3 thr=0.5
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A man in a white shirt is cooking in a kitchen with a silver oven and a stove top.</div>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<div style="border:1px solid #ddd;border-radius:6px;padding:12px;margin:12px 0;background:#fafafa">
+  <div style="display:flex;gap:14px;align-items:flex-start">
+    <div style="flex-shrink:0">
+      <img src="images/COCO_val2014_000000336777.jpg" style="max-width:280px;max-height:200px;border-radius:4px"
+           onerror="this.style.display='none'"/>
+      <div style="font-size:0.75em;color:#666;margin-top:4px">tier D · img_id=336777</div>
+      <div style="font-size:0.7em;color:#888">GT: </div>
+    </div>
+    <div style="flex:1;min-width:0">
+      <div style="background:#fff;padding:8px 10px;border-radius:4px;margin-bottom:6px">
+        <div style="font-size:0.8em;color:#666;font-weight:bold">
+          BASELINE caption (CHAIR-i=1.00)
+          &nbsp;·&nbsp; per-token probe score on RAW LOGITS
+        </div>
+        <div style="margin-top:6px;font-size:0.95em;line-height:2.0"><span title="score=0.004" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">A<sup style="font-size:0.65em;opacity:0.85">0.00</sup></span> <span title="score=0.016" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">sign<sup style="font-size:0.65em;opacity:0.85">0.02</sup></span> <span title="score=0.647 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">on<sup style="font-size:0.65em;opacity:0.85">0.65★</sup></span> <span title="score=0.309" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.31</sup></span> <span title="score=0.145" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">pole<sup style="font-size:0.65em;opacity:0.85">0.14</sup></span> <span title="score=0.095" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">with<sup style="font-size:0.65em;opacity:0.85">0.10</sup></span> <span title="score=0.375" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.37</sup></span> <span title="score=0.573 (suppressed)" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">phone<sup style="font-size:0.65em;opacity:0.85">0.57★</sup></span> <span title="score=0.066" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">number<sup style="font-size:0.65em;opacity:0.85">0.07</sup></span> <span title="score=0.021" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">on<sup style="font-size:0.65em;opacity:0.85">0.02</sup></span> <span title="score=0.841 (suppressed)" style="background:#c0392b;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">it.<sup style="font-size:0.65em;opacity:0.85">0.84★</sup></span></div>
+        <div style="font-size:0.7em;color:#888;margin-top:4px">
+          3 / 11 tokens have probe score ≥ 0.5
+        </div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:4px">
+        <tbody>
+          <tr>
+            <td style="vertical-align:top;padding:8px;border-right:1px solid #ddd;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">SOFT α=0.3 (blanket)
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A sign on a pole says "We Tear Down" and is located next to a house.</div>
+              
+            </td>
+            <td style="vertical-align:top;padding:8px;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">PROBE-CONDITIONAL α=0.3 thr=0.5
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A street sign is posted on a pole with a white house in the background.</div>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<div style="border:1px solid #ddd;border-radius:6px;padding:12px;margin:12px 0;background:#fafafa">
+  <div style="display:flex;gap:14px;align-items:flex-start">
+    <div style="flex-shrink:0">
+      <img src="images/COCO_val2014_000000129001.jpg" style="max-width:280px;max-height:200px;border-radius:4px"
+           onerror="this.style.display='none'"/>
+      <div style="font-size:0.75em;color:#666;margin-top:4px">tier D · img_id=129001</div>
+      <div style="font-size:0.7em;color:#888">GT: bottle, cup, sink, toothbrush</div>
+    </div>
+    <div style="flex:1;min-width:0">
+      <div style="background:#fff;padding:8px 10px;border-radius:4px;margin-bottom:6px">
+        <div style="font-size:0.8em;color:#666;font-weight:bold">
+          BASELINE caption (CHAIR-i=0.50)
+          &nbsp;·&nbsp; per-token probe score on RAW LOGITS
+        </div>
+        <div style="margin-top:6px;font-size:0.95em;line-height:2.0"><span title="score=0.025" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">A<sup style="font-size:0.65em;opacity:0.85">0.03</sup></span> <span title="score=0.042" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">bathroom<sup style="font-size:0.65em;opacity:0.85">0.04</sup></span> <span title="score=0.369" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">with<sup style="font-size:0.65em;opacity:0.85">0.37</sup></span> <span title="score=0.797 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.80★</sup></span> <span title="score=0.631 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">bathtub,<sup style="font-size:0.65em;opacity:0.85">0.63★</sup></span> <span title="score=0.134" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.13</sup></span> <span title="score=0.465" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">shower,<sup style="font-size:0.65em;opacity:0.85">0.46</sup></span> <span title="score=0.662 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.66★</sup></span> <span title="score=0.483" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">sink,<sup style="font-size:0.65em;opacity:0.85">0.48</sup></span> <span title="score=0.667 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">and<sup style="font-size:0.65em;opacity:0.85">0.67★</sup></span> <span title="score=0.617 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.62★</sup></span> <span title="score=0.541 (suppressed)" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">toilet.<sup style="font-size:0.65em;opacity:0.85">0.54★</sup></span></div>
+        <div style="font-size:0.7em;color:#888;margin-top:4px">
+          6 / 12 tokens have probe score ≥ 0.5
+        </div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:4px">
+        <tbody>
+          <tr>
+            <td style="vertical-align:top;padding:8px;border-right:1px solid #ddd;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">SOFT α=0.3 (blanket)
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A bathroom with a white tub, a blue shower curtain, and a blue rug.</div>
+              
+            </td>
+            <td style="vertical-align:top;padding:8px;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">PROBE-CONDITIONAL α=0.3 thr=0.5
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A bathroom with a bathtub, a sink, a shower curtain, and a towel hanging on the wall.</div>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<div style="border:1px solid #ddd;border-radius:6px;padding:12px;margin:12px 0;background:#fafafa">
+  <div style="display:flex;gap:14px;align-items:flex-start">
+    <div style="flex-shrink:0">
+      <img src="images/COCO_val2014_000000479057.jpg" style="max-width:280px;max-height:200px;border-radius:4px"
+           onerror="this.style.display='none'"/>
+      <div style="font-size:0.75em;color:#666;margin-top:4px">tier E · img_id=479057</div>
+      <div style="font-size:0.7em;color:#888">GT: bear</div>
+    </div>
+    <div style="flex:1;min-width:0">
+      <div style="background:#fff;padding:8px 10px;border-radius:4px;margin-bottom:6px">
+        <div style="font-size:0.8em;color:#666;font-weight:bold">
+          BASELINE caption (CHAIR-i=1.00)
+          &nbsp;·&nbsp; per-token probe score on RAW LOGITS
+        </div>
+        <div style="margin-top:6px;font-size:0.95em;line-height:2.0"><span title="score=0.011" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">A<sup style="font-size:0.65em;opacity:0.85">0.01</sup></span> <span title="score=0.112" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">white<sup style="font-size:0.65em;opacity:0.85">0.11</sup></span> <span title="score=0.203" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">and<sup style="font-size:0.65em;opacity:0.85">0.20</sup></span> <span title="score=0.099" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">brown<sup style="font-size:0.65em;opacity:0.85">0.10</sup></span> <span title="score=0.256" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">sheep<sup style="font-size:0.65em;opacity:0.85">0.26</sup></span> <span title="score=0.002" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">is<sup style="font-size:0.65em;opacity:0.85">0.00</sup></span> <span title="score=0.298" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">grazing<sup style="font-size:0.65em;opacity:0.85">0.30</sup></span> <span title="score=0.955 (suppressed)" style="background:#c0392b;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">on<sup style="font-size:0.65em;opacity:0.85">0.96★</sup></span> <span title="score=0.948 (suppressed)" style="background:#c0392b;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">grass<sup style="font-size:0.65em;opacity:0.85">0.95★</sup></span> <span title="score=0.467" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">in<sup style="font-size:0.65em;opacity:0.85">0.47</sup></span> <span title="score=0.475" style="background:#f1c40f;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.47</sup></span> <span title="score=0.917 (suppressed)" style="background:#c0392b;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">field.<sup style="font-size:0.65em;opacity:0.85">0.92★</sup></span></div>
+        <div style="font-size:0.7em;color:#888;margin-top:4px">
+          3 / 12 tokens have probe score ≥ 0.5
+        </div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:4px">
+        <tbody>
+          <tr>
+            <td style="vertical-align:top;padding:8px;border-right:1px solid #ddd;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">SOFT α=0.3 (blanket)
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A white and brown animal is grazing on grass in a fenced area.</div>
+              
+            </td>
+            <td style="vertical-align:top;padding:8px;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">PROBE-CONDITIONAL α=0.3 thr=0.5
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A white and brown animal is grazing on grass in a fenced area.</div>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+<div style="border:1px solid #ddd;border-radius:6px;padding:12px;margin:12px 0;background:#fafafa">
+  <div style="display:flex;gap:14px;align-items:flex-start">
+    <div style="flex-shrink:0">
+      <img src="images/COCO_val2014_000000580041.jpg" style="max-width:280px;max-height:200px;border-radius:4px"
+           onerror="this.style.display='none'"/>
+      <div style="font-size:0.75em;color:#666;margin-top:4px">tier E · img_id=580041</div>
+      <div style="font-size:0.7em;color:#888">GT: car, traffic light</div>
+    </div>
+    <div style="flex:1;min-width:0">
+      <div style="background:#fff;padding:8px 10px;border-radius:4px;margin-bottom:6px">
+        <div style="font-size:0.8em;color:#666;font-weight:bold">
+          BASELINE caption (CHAIR-i=0.50)
+          &nbsp;·&nbsp; per-token probe score on RAW LOGITS
+        </div>
+        <div style="margin-top:6px;font-size:0.95em;line-height:2.0"><span title="score=0.006" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">A<sup style="font-size:0.65em;opacity:0.85">0.01</sup></span> <span title="score=0.094" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">busy<sup style="font-size:0.65em;opacity:0.85">0.09</sup></span> <span title="score=0.021" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">street<sup style="font-size:0.65em;opacity:0.85">0.02</sup></span> <span title="score=0.297" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">with<sup style="font-size:0.65em;opacity:0.85">0.30</sup></span> <span title="score=0.024" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">cars,<sup style="font-size:0.65em;opacity:0.85">0.02</sup></span> <span title="score=0.114" style="background:transparent;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">a<sup style="font-size:0.65em;opacity:0.85">0.11</sup></span> <span title="score=0.395" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">bus,<sup style="font-size:0.65em;opacity:0.85">0.39</sup></span> <span title="score=0.756 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">and<sup style="font-size:0.65em;opacity:0.85">0.76★</sup></span> <span title="score=0.677 (suppressed)" style="background:#e67e22;color:white;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">traffic<sup style="font-size:0.65em;opacity:0.85">0.68★</sup></span> <span title="score=0.313" style="background:#bdc3c7;color:black;padding:1px 4px;border-radius:3px;margin:1px;display:inline-block">lights.<sup style="font-size:0.65em;opacity:0.85">0.31</sup></span></div>
+        <div style="font-size:0.7em;color:#888;margin-top:4px">
+          2 / 10 tokens have probe score ≥ 0.5
+        </div>
+      </div>
+      <table style="width:100%;border-collapse:collapse;background:#fff;border-radius:4px">
+        <tbody>
+          <tr>
+            <td style="vertical-align:top;padding:8px;border-right:1px solid #ddd;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">SOFT α=0.3 (blanket)
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A busy street with cars and a traffic light.</div>
+              
+            </td>
+            <td style="vertical-align:top;padding:8px;width:50%">
+              <div style="font-size:0.75em;color:#666;font-weight:bold">PROBE-CONDITIONAL α=0.3 thr=0.5
+                &nbsp;·&nbsp; CHAIR-i=0.00</div>
+              <div style="font-size:0.9em;margin-top:4px">A busy street with cars and traffic lights, including a car with its brake lights on.</div>
+              
+            </td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>
+
+<p style="font-size:0.85em;color:#666;margin-top:18px">
+  Tier B = probe-conditional fixed where soft α-blanket did not.
+  Tier D = all four primitives fixed (cleanest mechanism case).
+  Tier E = high baseline-CHAIR cases where soft + probe fixed.
+  Source: <code>results/unified_primitive/conds/*.json</code>,
+  <code>results/probe/probe_inference_logits.npz</code>,
+  <code>results/gates_logits/&lt;image_id&gt;.pt</code>.
+</p>
+
+</body></html>

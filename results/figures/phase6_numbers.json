@@ -1,0 +1,18 @@
+{
+  "scale_factor": 0.3,
+  "baseline_mean_chair_i": 0.06843333333333333,
+  "intervention_mean_chair_i": 0.05276666666666666,
+  "baseline_mean_chair_s": 0.138,
+  "intervention_mean_chair_s": 0.108,
+  "n_images": 500,
+  "n_fixed": 23,
+  "n_broken": 8,
+  "n_improved": 7,
+  "n_worsened": 11,
+  "target_experts": [
+    4,
+    47,
+    17
+  ],
+  "fluency_f1_grounded": 0.9736555753893753
+}

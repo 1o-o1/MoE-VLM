@@ -1,0 +1,71 @@
+{
+  "n_images": 500,
+  "alpha": 0.3,
+  "threshold": 0.5,
+  "delta": 1.2039728043259361,
+  "targets": [
+    4,
+    47,
+    17
+  ],
+  "target_source": "target_set",
+  "model_path": "LanguageBind/MoE-LLaVA-StableLM-1.6B-4e",
+  "summaries": {
+    "soft_alpha": {
+      "condition": "soft_alpha=0.3",
+      "n_images": 500,
+      "baseline_chair_i": 0.06913333333333332,
+      "intervention_chair_i": 0.060033333333333334,
+      "delta_chair_i_rel_pct": -13.162970106075203,
+      "baseline_chair_s": 0.142,
+      "intervention_chair_s": 0.122,
+      "fluency_f1_grounded": 0.9745747913847437,
+      "n_grounded_for_fluency": 429,
+      "n_fixed": 24,
+      "n_broken": 14,
+      "caption_diff_count": 343
+    },
+    "hard_mask": {
+      "condition": "hard_mask",
+      "n_images": 500,
+      "baseline_chair_i": 0.06913333333333332,
+      "intervention_chair_i": 0.0633,
+      "delta_chair_i_rel_pct": -8.437801350048211,
+      "baseline_chair_s": 0.142,
+      "intervention_chair_s": 0.128,
+      "fluency_f1_grounded": 0.9829821688034039,
+      "n_grounded_for_fluency": 429,
+      "n_fixed": 13,
+      "n_broken": 6,
+      "caption_diff_count": 255
+    },
+    "logit_shift": {
+      "condition": "logit_shift_delta=1.204",
+      "n_images": 500,
+      "baseline_chair_i": 0.06913333333333332,
+      "intervention_chair_i": 0.0714,
+      "delta_chair_i_rel_pct": 3.278688524590185,
+      "baseline_chair_s": 0.142,
+      "intervention_chair_s": 0.146,
+      "fluency_f1_grounded": 0.9846962959894211,
+      "n_grounded_for_fluency": 429,
+      "n_fixed": 10,
+      "n_broken": 12,
+      "caption_diff_count": 228
+    },
+    "probe_conditional": {
+      "condition": "probe_conditional_alpha=0.3_thr=0.5",
+      "n_images": 500,
+      "baseline_chair_i": 0.06913333333333332,
+      "intervention_chair_i": 0.05843333333333333,
+      "delta_chair_i_rel_pct": -15.47733847637415,
+      "baseline_chair_s": 0.142,
+      "intervention_chair_s": 0.118,
+      "fluency_f1_grounded": 0.9766632122593326,
+      "n_grounded_for_fluency": 429,
+      "n_fixed": 20,
+      "n_broken": 8,
+      "caption_diff_count": 329
+    }
+  }
+}

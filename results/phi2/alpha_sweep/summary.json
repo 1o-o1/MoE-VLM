@@ -1,0 +1,27 @@
+{
+  "rows": [
+    {
+      "alpha": 0.3,
+      "n_images": 500,
+      "baseline_chair_i": 0.0578,
+      "intervention_chair_i": 0.054733333333333335,
+      "baseline_chair_s": 0.124,
+      "intervention_chair_s": 0.114,
+      "fluency_f1_grounded": 0.9849162798493964,
+      "n_grounded_for_fluency": 438,
+      "n_fixed": 11,
+      "n_broken": 6,
+      "targets": [
+        14,
+        19,
+        31
+      ]
+    }
+  ],
+  "targets": [
+    14,
+    19,
+    31
+  ],
+  "target_source": "ses_significant (fallback top-3)"
+}

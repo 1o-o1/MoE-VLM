@@ -1,0 +1,37 @@
+{
+  "results\\unified_primitive\\conds\\hard_mask.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.06913333333333332,
+    "intervention_chair_i": 0.0633,
+    "delta_chair_i_abs": -0.005833333333333329,
+    "delta_chair_i_abs_ci95": [
+      -0.014499999999999999,
+      0.0024999999999999888
+    ],
+    "delta_chair_i_rel_pct": -8.437801350048211,
+    "delta_chair_i_rel_ci95_pct": [
+      -19.701469806188815,
+      3.7668040320964598
+    ],
+    "baseline_chair_s": 0.142,
+    "intervention_chair_s": 0.128,
+    "delta_chair_s_abs": -0.013999999999999985,
+    "delta_chair_s_abs_ci95": [
+      -0.032049999999999995,
+      0.0020000000000000018
+    ],
+    "delta_chair_s_rel_pct": -9.859154929577455,
+    "n_fixed": 13,
+    "n_fixed_ci95": [
+      7,
+      21
+    ],
+    "n_broken": 6,
+    "n_broken_ci95": [
+      2,
+      11
+    ],
+    "net_fix_minus_break": 7,
+    "mcnemar_p_two_sided": 0.1670684814453125
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "rows": [
+    {
+      "mask_tag": "baseline",
+      "mask": [],
+      "baseline_chair_i": 0.0732,
+      "intervention_chair_i": 0.0732,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.138,
+      "fluency_f1_grounded": 0.9999999720646444,
+      "n_fixed": 0,
+      "n_broken": 0,
+      "pretty_label": "baseline"
+    },
+    {
+      "mask_tag": "4",
+      "mask": [
+        4
+      ],
+      "baseline_chair_i": 0.0732,
+      "intervention_chair_i": 0.07173333333333333,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.134,
+      "fluency_f1_grounded": 0.9852098637279945,
+      "n_fixed": 10,
+      "n_broken": 8,
+      "pretty_label": "L1\u00b7E0"
+    },
+    {
+      "mask_tag": "47",
+      "mask": [
+        47
+      ],
+      "baseline_chair_i": 0.0732,
+      "intervention_chair_i": 0.06620000000000001,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.124,
+      "fluency_f1_grounded": 0.9846209586358126,
+      "n_fixed": 12,
+      "n_broken": 5,
+      "pretty_label": "L11\u00b7E3"
+    },
+    {
+      "mask_tag": "17",
+      "mask": [
+        17
+      ],
+      "baseline_chair_i": 0.0732,
+      "intervention_chair_i": 0.06203333333333333,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.122,
+      "fluency_f1_grounded": 0.9850183891309663,
+      "n_fixed": 12,
+      "n_broken": 4,
+      "pretty_label": "L4\u00b7E1"
+    },
+    {
+      "mask_tag": "4_17_47",
+      "mask": [
+        4,
+        17,
+        47
+      ],
+      "baseline_chair_i": 0.0732,
+      "intervention_chair_i": 0.06773333333333334,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.13,
+      "fluency_f1_grounded": 0.9834521780711039,
+      "n_fixed": 10,
+      "n_broken": 6,
+      "pretty_label": "L1\u00b7E0  +  L4\u00b7E1  +  L11\u00b7E3"
+    }
+  ],
+  "alpha_reference": {
+    "alpha": 0.3,
+    "n_images": 500,
+    "baseline_chair_i": 0.06843333333333333,
+    "intervention_chair_i": 0.05276666666666666,
+    "baseline_chair_s": 0.138,
+    "intervention_chair_s": 0.108,
+    "fluency_f1_grounded": 0.9736555753893753,
+    "n_grounded_for_fluency": 431,
+    "n_fixed": 23,
+    "n_broken": 8,
+    "targets": [
+      4,
+      47,
+      17
+    ]
+  }
+}

@@ -1,0 +1,50 @@
+{
+  "rows": [
+    {
+      "name": "LogisticRegression",
+      "auroc_holdout": 0.6731443994601889,
+      "auroc_cv_mean": 0.6494030774795831,
+      "auroc_cv_std": 0.06735174387932967,
+      "pr_auc_holdout": 0.1791906199559166,
+      "f1_tuned": 0.2553191489361702,
+      "f1_default": 0.2553191489361702,
+      "accuracy": 0.6728971962616822,
+      "best_threshold": 0.50292494527296,
+      "n_train": 856,
+      "n_test": 214,
+      "n_hallucinated": 96,
+      "n_grounded": 974
+    },
+    {
+      "name": "LightGBM",
+      "auroc_holdout": 0.728744939271255,
+      "auroc_cv_mean": 0.666542774461928,
+      "auroc_cv_std": 0.04582453400735265,
+      "pr_auc_holdout": 0.1826645544424106,
+      "f1_tuned": 0.0,
+      "f1_default": 0.1875,
+      "accuracy": 0.9112149532710281,
+      "best_threshold": 0.8899709677233558,
+      "n_train": 856,
+      "n_test": 214,
+      "n_hallucinated": 96,
+      "n_grounded": 974
+    },
+    {
+      "name": "MLP-64-32",
+      "auroc_holdout": 0.3398110661268556,
+      "auroc_cv_mean": 0.5175406597381638,
+      "auroc_cv_std": 0.06001469707808114,
+      "pr_auc_holdout": 0.07115426869258448,
+      "f1_tuned": 0.08421052631578947,
+      "f1_default": 0.0,
+      "accuracy": 0.5934579439252337,
+      "best_threshold": 0.22754953801631927,
+      "n_train": 856,
+      "n_test": 214,
+      "n_hallucinated": 96,
+      "n_grounded": 974
+    }
+  ],
+  "input": "results/phi2/probe/probe_dataset.pt"
+}

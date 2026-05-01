@@ -1,0 +1,37 @@
+{
+  "results\\unified_primitive\\conds\\logit_shift.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.06913333333333332,
+    "intervention_chair_i": 0.0714,
+    "delta_chair_i_abs": 0.0022666666666666807,
+    "delta_chair_i_abs_ci95": [
+      -0.006733333333333327,
+      0.011601666666666672
+    ],
+    "delta_chair_i_rel_pct": 3.278688524590185,
+    "delta_chair_i_rel_ci95_pct": [
+      -9.043035203919603,
+      18.94709710677234
+    ],
+    "baseline_chair_s": 0.142,
+    "intervention_chair_s": 0.146,
+    "delta_chair_s_abs": 0.0040000000000000036,
+    "delta_chair_s_abs_ci95": [
+      -0.014000000000000012,
+      0.023999999999999994
+    ],
+    "delta_chair_s_rel_pct": 2.816901408450707,
+    "n_fixed": 10,
+    "n_fixed_ci95": [
+      4,
+      17
+    ],
+    "n_broken": 12,
+    "n_broken_ci95": [
+      6,
+      19
+    ],
+    "net_fix_minus_break": -2,
+    "mcnemar_p_two_sided": 0.8318119049072266
+  }
+}

@@ -1,0 +1,37 @@
+{
+  "results\\alpha_sweep\\alpha_0.3_chair_v2.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.0675,
+    "intervention_chair_i": 0.053066666666666665,
+    "delta_chair_i_abs": -0.01443333333333334,
+    "delta_chair_i_abs_ci95": [
+      -0.02546833333333334,
+      -0.004130833333333325
+    ],
+    "delta_chair_i_rel_pct": -21.382716049382726,
+    "delta_chair_i_rel_ci95_pct": [
+      -34.962643062573235,
+      -6.186948706853514
+    ],
+    "baseline_chair_s": 0.138,
+    "intervention_chair_s": 0.108,
+    "delta_chair_s_abs": -0.030000000000000013,
+    "delta_chair_s_abs_ci95": [
+      -0.05000000000000002,
+      -0.007999999999999993
+    ],
+    "delta_chair_s_rel_pct": -21.739130434782616,
+    "n_fixed": 23,
+    "n_fixed_ci95": [
+      14,
+      33
+    ],
+    "n_broken": 8,
+    "n_broken_ci95": [
+      3,
+      14
+    ],
+    "net_fix_minus_break": 15,
+    "mcnemar_p_two_sided": 0.010673840530216694
+  }
+}

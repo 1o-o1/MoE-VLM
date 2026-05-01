@@ -1,0 +1,65 @@
+# Build artifacts and caches
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+venv/
+env/
+.venv/
+ENV/
+
+# Editor / IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Project-specific large artifacts
+results/gates/
+results/gates_logits/
+results/figures/images/
+results/captions/captions.json
+*.tar.gz
+*.tgz
+*.zip
+
+# Tensor caches
+*.pt
+
+# Data directories (raw datasets)
+data/
+vendor/
+
+# Local plan files (not part of the repo)
+.claude/
+
+# Build outputs from LaTeX
+*.aux
+*.log
+*.out
+*.synctex.gz
+*.fdb_latexmk
+*.fls
+papers/cvpr2026/*.bbl
+papers/cvpr2026/*.blg
+
+# Environment files
+.env
+
+# Paper drafts & internal docs (kept locally, not published)
+papers/
+docs/
+CITATION.cff
+
+# Presentation / demo artifacts (not needed to reproduce results)
+results/figures/presentation.pptx
+results/figures/demo.mp4
+results/figures/demo_preview_*.png

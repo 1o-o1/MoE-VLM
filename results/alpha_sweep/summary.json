@@ -1,0 +1,78 @@
+{
+  "rows": [
+    {
+      "alpha": 0.0,
+      "n_images": 500,
+      "baseline_chair_i": 0.06843333333333333,
+      "intervention_chair_i": 0.0575,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.122,
+      "fluency_f1_grounded": 0.9682898309833765,
+      "n_grounded_for_fluency": 431,
+      "n_fixed": 27,
+      "n_broken": 19,
+      "targets": [
+        4,
+        47,
+        17
+      ]
+    },
+    {
+      "alpha": 0.1,
+      "n_images": 500,
+      "baseline_chair_i": 0.06843333333333333,
+      "intervention_chair_i": 0.0605,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.12,
+      "fluency_f1_grounded": 0.9688257198875853,
+      "n_grounded_for_fluency": 431,
+      "n_fixed": 21,
+      "n_broken": 12,
+      "targets": [
+        4,
+        47,
+        17
+      ]
+    },
+    {
+      "alpha": 0.2,
+      "n_images": 500,
+      "baseline_chair_i": 0.06843333333333333,
+      "intervention_chair_i": 0.052833333333333336,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.108,
+      "fluency_f1_grounded": 0.9716736020178917,
+      "n_grounded_for_fluency": 431,
+      "n_fixed": 25,
+      "n_broken": 10,
+      "targets": [
+        4,
+        47,
+        17
+      ]
+    },
+    {
+      "alpha": 0.3,
+      "n_images": 500,
+      "baseline_chair_i": 0.06843333333333333,
+      "intervention_chair_i": 0.05276666666666666,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.108,
+      "fluency_f1_grounded": 0.9736555753893753,
+      "n_grounded_for_fluency": 431,
+      "n_fixed": 23,
+      "n_broken": 8,
+      "targets": [
+        4,
+        47,
+        17
+      ]
+    }
+  ],
+  "targets": [
+    4,
+    47,
+    17
+  ],
+  "target_source": "ses_significant (fallback top-3)"
+}

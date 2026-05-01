@@ -1,0 +1,42 @@
+{
+  "condition": "intervened",
+  "alpha": 0.3,
+  "splits": {
+    "random": {
+      "n": 1000,
+      "accuracy": 0.904,
+      "precision": 0.8914728682170543,
+      "recall": 0.92,
+      "f1": 0.905511811023622,
+      "yes_rate": 0.516,
+      "tp": 460,
+      "fp": 56,
+      "tn": 444,
+      "fn": 40
+    },
+    "popular": {
+      "n": 1000,
+      "accuracy": 0.876,
+      "precision": 0.8455882352941176,
+      "recall": 0.92,
+      "f1": 0.8812260536398467,
+      "yes_rate": 0.544,
+      "tp": 460,
+      "fp": 84,
+      "tn": 416,
+      "fn": 40
+    },
+    "adversarial": {
+      "n": 1000,
+      "accuracy": 0.8,
+      "precision": 0.7419354838709677,
+      "recall": 0.92,
+      "f1": 0.8214285714285714,
+      "yes_rate": 0.62,
+      "tp": 460,
+      "fp": 160,
+      "tn": 340,
+      "fn": 40
+    }
+  }
+}

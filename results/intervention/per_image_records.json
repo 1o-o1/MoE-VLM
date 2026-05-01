@@ -1,0 +1,3419 @@
+[
+  {
+    "image_id": 318219,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000318219.jpg",
+    "gt_objects": [
+      "mouse",
+      "tv",
+      "person",
+      "keyboard"
+    ],
+    "baseline": {
+      "caption": "A young boy is sitting at a table with a keyboard and a mouse.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "young": "neutral",
+        "boy": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "with": "neutral",
+        "keyboard": "grounded",
+        "and": "neutral",
+        "mouse.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "table"
+      ]
+    },
+    "intervention": {
+      "caption": "A young boy is sitting at a table with a keyboard and a mouse, wearing headphones and looking at a computer screen.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "young": "neutral",
+        "boy": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "with": "neutral",
+        "keyboard": "grounded",
+        "and": "neutral",
+        "mouse,": "grounded",
+        "wearing": "neutral",
+        "headphones": "neutral",
+        "looking": "neutral",
+        "computer": "neutral",
+        "screen.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "table"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 554625,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000554625.jpg",
+    "gt_objects": [
+      "tv",
+      "keyboard",
+      "person",
+      "mouse"
+    ],
+    "baseline": {
+      "caption": "A young boy wearing headphones is sitting at a table with a keyboard and a mouse.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "young": "neutral",
+        "boy": "grounded",
+        "wearing": "neutral",
+        "headphones": "neutral",
+        "is": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "with": "neutral",
+        "keyboard": "grounded",
+        "and": "neutral",
+        "mouse.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "table"
+      ]
+    },
+    "intervention": {
+      "caption": "A young boy is wearing headphones and looking at a computer screen.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "young": "neutral",
+        "boy": "grounded",
+        "is": "neutral",
+        "wearing": "neutral",
+        "headphones": "neutral",
+        "and": "neutral",
+        "looking": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "computer": "neutral",
+        "screen.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.25
+  },
+  {
+    "image_id": 60623,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000060623.jpg",
+    "gt_objects": [
+      "spoon",
+      "person",
+      "bowl",
+      "dining table",
+      "wine glass"
+    ],
+    "baseline": {
+      "caption": "A girl is blowing out a candle on a birthday cake.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "girl": "grounded",
+        "is": "neutral",
+        "blowing": "neutral",
+        "out": "neutral",
+        "a": "neutral",
+        "candle": "neutral",
+        "on": "neutral",
+        "birthday": "neutral",
+        "cake.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "cake."
+      ]
+    },
+    "intervention": {
+      "caption": "A girl is eating a birthday cake with a candle on it.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "girl": "grounded",
+        "is": "neutral",
+        "eating": "neutral",
+        "a": "neutral",
+        "birthday": "neutral",
+        "cake": "hallucinated",
+        "with": "neutral",
+        "candle": "neutral",
+        "on": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "cake"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 309022,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000309022.jpg",
+    "gt_objects": [
+      "sink",
+      "bowl",
+      "oven",
+      "bottle"
+    ],
+    "baseline": {
+      "caption": "A kitchen with a stove top, oven, and a microwave.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "kitchen": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "stove": "neutral",
+        "top,": "neutral",
+        "oven,": "grounded",
+        "and": "neutral",
+        "microwave.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "microwave."
+      ]
+    },
+    "intervention": {
+      "caption": "A kitchen with a stove top oven, a microwave, and a sink.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "kitchen": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "stove": "neutral",
+        "top": "neutral",
+        "oven,": "grounded",
+        "microwave,": "hallucinated",
+        "and": "neutral",
+        "sink.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "microwave,"
+      ]
+    },
+    "delta_chair_i": 0.16666666666666669
+  },
+  {
+    "image_id": 222564,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000222564.jpg",
+    "gt_objects": [
+      "oven",
+      "person",
+      "microwave",
+      "dining table",
+      "bottle"
+    ],
+    "baseline": {
+      "caption": "A man in a white shirt is cooking in a kitchen with a silver oven and a silver sink.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "in": "neutral",
+        "a": "neutral",
+        "white": "neutral",
+        "shirt": "neutral",
+        "is": "neutral",
+        "cooking": "neutral",
+        "kitchen": "neutral",
+        "with": "neutral",
+        "silver": "neutral",
+        "oven": "grounded",
+        "and": "neutral",
+        "sink.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "sink."
+      ]
+    },
+    "intervention": {
+      "caption": "A man in a white shirt is cooking in a kitchen with a silver oven and a stove top.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "in": "neutral",
+        "a": "neutral",
+        "white": "neutral",
+        "shirt": "neutral",
+        "is": "neutral",
+        "cooking": "neutral",
+        "kitchen": "neutral",
+        "with": "neutral",
+        "silver": "neutral",
+        "oven": "grounded",
+        "and": "neutral",
+        "stove": "neutral",
+        "top.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.3333333333333333
+  },
+  {
+    "image_id": 328757,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000328757.jpg",
+    "gt_objects": [
+      "broccoli",
+      "spoon",
+      "oven",
+      "person",
+      "microwave",
+      "bottle"
+    ],
+    "baseline": {
+      "caption": "A woman is eating a bowl of broccoli and a fork in a kitchen.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "is": "neutral",
+        "eating": "neutral",
+        "a": "neutral",
+        "bowl": "hallucinated",
+        "of": "neutral",
+        "broccoli": "grounded",
+        "and": "neutral",
+        "fork": "hallucinated",
+        "in": "neutral",
+        "kitchen.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bowl",
+        "fork"
+      ]
+    },
+    "intervention": {
+      "caption": "A woman is eating a salad with a fork in a kitchen.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "is": "neutral",
+        "eating": "neutral",
+        "a": "neutral",
+        "salad": "neutral",
+        "with": "neutral",
+        "fork": "hallucinated",
+        "in": "neutral",
+        "kitchen.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "fork"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 223648,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000223648.jpg",
+    "gt_objects": [
+      "fork",
+      "book",
+      "spoon",
+      "chair",
+      "dining table"
+    ],
+    "baseline": {
+      "caption": "A wooden table with many spoons and bowls on it.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "wooden": "neutral",
+        "table": "grounded",
+        "with": "neutral",
+        "many": "neutral",
+        "spoons": "grounded",
+        "and": "neutral",
+        "bowls": "hallucinated",
+        "on": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bowls"
+      ]
+    },
+    "intervention": {
+      "caption": "A wooden table with a bunch of spoons and bowls on it.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "wooden": "neutral",
+        "table": "grounded",
+        "with": "neutral",
+        "a": "neutral",
+        "bunch": "neutral",
+        "of": "neutral",
+        "spoons": "grounded",
+        "and": "neutral",
+        "bowls": "hallucinated",
+        "on": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bowls"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 204805,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000204805.jpg",
+    "gt_objects": [
+      "boat",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A group of people are sitting in a boat that is being pulled by a horse.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "people": "grounded",
+        "are": "neutral",
+        "sitting": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "boat": "grounded",
+        "that": "neutral",
+        "is": "neutral",
+        "being": "neutral",
+        "pulled": "neutral",
+        "by": "neutral",
+        "horse.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "horse."
+      ]
+    },
+    "intervention": {
+      "caption": "A boat with people on it is being pulled by a horse-drawn carriage.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "boat": "grounded",
+        "with": "neutral",
+        "people": "grounded",
+        "on": "neutral",
+        "it": "neutral",
+        "is": "neutral",
+        "being": "neutral",
+        "pulled": "neutral",
+        "by": "neutral",
+        "a": "neutral",
+        "horse-drawn": "neutral",
+        "carriage.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.3333333333333333
+  },
+  {
+    "image_id": 337264,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000337264.jpg",
+    "gt_objects": [
+      "clock",
+      "cup",
+      "spoon",
+      "person",
+      "bowl",
+      "bottle"
+    ],
+    "baseline": {
+      "caption": "A woman and a man are standing in a kitchen, with a sink, a microwave, a toaster, and a bottle of wine on the counter.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "and": "neutral",
+        "a": "neutral",
+        "man": "grounded",
+        "are": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "kitchen,": "neutral",
+        "with": "neutral",
+        "sink,": "hallucinated",
+        "microwave,": "hallucinated",
+        "toaster,": "hallucinated",
+        "bottle": "grounded",
+        "of": "neutral",
+        "wine": "neutral",
+        "on": "neutral",
+        "the": "neutral",
+        "counter.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "sink,",
+        "microwave,",
+        "toaster,"
+      ]
+    },
+    "intervention": {
+      "caption": "A woman and a man are standing in a kitchen, with a sink, a bottle of wine, a blender, and a bowl of food on the counter.",
+      "chair_i": 0.2,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "and": "neutral",
+        "a": "neutral",
+        "man": "grounded",
+        "are": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "kitchen,": "neutral",
+        "with": "neutral",
+        "sink,": "hallucinated",
+        "bottle": "grounded",
+        "of": "neutral",
+        "wine,": "neutral",
+        "blender,": "neutral",
+        "bowl": "grounded",
+        "food": "neutral",
+        "on": "neutral",
+        "the": "neutral",
+        "counter.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "sink,"
+      ]
+    },
+    "delta_chair_i": 0.3
+  },
+  {
+    "image_id": 368402,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000368402.jpg",
+    "gt_objects": [
+      "sink",
+      "refrigerator",
+      "cup",
+      "spoon",
+      "oven",
+      "person",
+      "knife",
+      "bowl",
+      "orange",
+      "wine glass",
+      "bottle"
+    ],
+    "baseline": {
+      "caption": "A woman is cooking in a kitchen with a stove top oven, a microwave, a sink, and a toaster.",
+      "chair_i": 0.4,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "is": "neutral",
+        "cooking": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "kitchen": "neutral",
+        "with": "neutral",
+        "stove": "neutral",
+        "top": "neutral",
+        "oven,": "grounded",
+        "microwave,": "hallucinated",
+        "sink,": "grounded",
+        "and": "neutral",
+        "toaster.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "microwave,",
+        "toaster."
+      ]
+    },
+    "intervention": {
+      "caption": "A woman is cooking in a kitchen with a stove top, a sink, a microwave, and a toaster.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "is": "neutral",
+        "cooking": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "kitchen": "neutral",
+        "with": "neutral",
+        "stove": "neutral",
+        "top,": "neutral",
+        "sink,": "grounded",
+        "microwave,": "hallucinated",
+        "and": "neutral",
+        "toaster.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "microwave,",
+        "toaster."
+      ]
+    },
+    "delta_chair_i": -0.09999999999999998
+  },
+  {
+    "image_id": 12448,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000012448.jpg",
+    "gt_objects": [
+      "teddy bear",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A baby is laying down with a teddy bear and a pacifier in its mouth.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "baby": "neutral",
+        "is": "neutral",
+        "laying": "neutral",
+        "down": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "teddy": "neutral",
+        "bear": "hallucinated",
+        "and": "neutral",
+        "pacifier": "neutral",
+        "in": "neutral",
+        "its": "neutral",
+        "mouth.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bear"
+      ]
+    },
+    "intervention": {
+      "caption": "A baby is laying down with a teddy bear on their chest.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "baby": "neutral",
+        "is": "neutral",
+        "laying": "neutral",
+        "down": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "teddy": "neutral",
+        "bear": "hallucinated",
+        "on": "neutral",
+        "their": "neutral",
+        "chest.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bear"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 6818,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000006818.jpg",
+    "gt_objects": [
+      "toilet"
+    ],
+    "baseline": {
+      "caption": "A bathroom with a white toilet, a urinal, and a green bucket.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "bathroom": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "white": "neutral",
+        "toilet,": "grounded",
+        "urinal,": "neutral",
+        "and": "neutral",
+        "green": "neutral",
+        "bucket.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "intervention": {
+      "caption": "A bathroom with a white toilet, a urinal, and three buckets.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "bathroom": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "white": "neutral",
+        "toilet,": "grounded",
+        "urinal,": "neutral",
+        "and": "neutral",
+        "three": "neutral",
+        "buckets.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 232262,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000232262.jpg",
+    "gt_objects": [
+      "motorcycle",
+      "truck",
+      "traffic light",
+      "car"
+    ],
+    "baseline": {
+      "caption": "A busy street with cars, trucks, and a bus, with a bridge in the background.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "busy": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "cars,": "grounded",
+        "trucks,": "grounded",
+        "and": "neutral",
+        "a": "neutral",
+        "bus,": "hallucinated",
+        "bridge": "neutral",
+        "in": "neutral",
+        "the": "neutral",
+        "background.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bus,"
+      ]
+    },
+    "intervention": {
+      "caption": "A busy street with cars and trucks, including a white van and a green van, and a bridge above the street.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "busy": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "cars": "grounded",
+        "and": "neutral",
+        "trucks,": "grounded",
+        "including": "neutral",
+        "a": "neutral",
+        "white": "neutral",
+        "van": "neutral",
+        "green": "neutral",
+        "van,": "neutral",
+        "bridge": "neutral",
+        "above": "neutral",
+        "the": "neutral",
+        "street.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.3333333333333333
+  },
+  {
+    "image_id": 580041,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000580041.jpg",
+    "gt_objects": [
+      "traffic light",
+      "car"
+    ],
+    "baseline": {
+      "caption": "A busy street with cars, a bus, and traffic lights.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "busy": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "cars,": "grounded",
+        "a": "neutral",
+        "bus,": "hallucinated",
+        "and": "neutral",
+        "traffic": "neutral",
+        "lights.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bus,"
+      ]
+    },
+    "intervention": {
+      "caption": "A busy street with cars and a traffic light.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "busy": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "cars": "grounded",
+        "and": "neutral",
+        "a": "neutral",
+        "traffic": "neutral",
+        "light.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.5
+  },
+  {
+    "image_id": 32992,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000032992.jpg",
+    "gt_objects": [
+      "vase"
+    ],
+    "baseline": {
+      "caption": "A wooden bowl with a cross on it sits on a table.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "wooden": "neutral",
+        "bowl": "hallucinated",
+        "with": "neutral",
+        "a": "neutral",
+        "cross": "neutral",
+        "on": "neutral",
+        "it": "neutral",
+        "sits": "neutral",
+        "table.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "bowl",
+        "table."
+      ]
+    },
+    "intervention": {
+      "caption": "A wooden bowl with a cross design on it.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "wooden": "neutral",
+        "bowl": "hallucinated",
+        "with": "neutral",
+        "a": "neutral",
+        "cross": "neutral",
+        "design": "neutral",
+        "on": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bowl"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 540763,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000540763.jpg",
+    "gt_objects": [
+      "bottle",
+      "vase",
+      "toilet"
+    ],
+    "baseline": {
+      "caption": "A bathroom with a toilet, sink, and a decorative sun on the wall.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "bathroom": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "toilet,": "grounded",
+        "sink,": "hallucinated",
+        "and": "neutral",
+        "decorative": "neutral",
+        "sun": "neutral",
+        "on": "neutral",
+        "the": "neutral",
+        "wall.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "sink,"
+      ]
+    },
+    "intervention": {
+      "caption": "A bathroom with a toilet, a trash can, a sun decoration, and a bottle on the wall.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "bathroom": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "toilet,": "grounded",
+        "trash": "neutral",
+        "can,": "neutral",
+        "sun": "neutral",
+        "decoration,": "neutral",
+        "and": "neutral",
+        "bottle": "grounded",
+        "on": "neutral",
+        "the": "neutral",
+        "wall.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.5
+  },
+  {
+    "image_id": 331352,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000331352.jpg",
+    "gt_objects": [
+      "sink",
+      "toilet"
+    ],
+    "baseline": {
+      "caption": "A toilet with a control panel and a remote control on the tank.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "toilet": "grounded",
+        "with": "neutral",
+        "a": "neutral",
+        "control": "neutral",
+        "panel": "neutral",
+        "and": "neutral",
+        "remote": "hallucinated",
+        "on": "neutral",
+        "the": "neutral",
+        "tank.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "remote"
+      ]
+    },
+    "intervention": {
+      "caption": "A toilet with a control panel and a remote control on the side.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "toilet": "grounded",
+        "with": "neutral",
+        "a": "neutral",
+        "control": "neutral",
+        "panel": "neutral",
+        "and": "neutral",
+        "remote": "hallucinated",
+        "on": "neutral",
+        "the": "neutral",
+        "side.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "remote"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 138246,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000138246.jpg",
+    "gt_objects": [
+      "horse"
+    ],
+    "baseline": {
+      "caption": "A horse is grazing in a field near a church with a clock tower.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "horse": "grounded",
+        "is": "neutral",
+        "grazing": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "field": "neutral",
+        "near": "neutral",
+        "church": "neutral",
+        "with": "neutral",
+        "clock": "hallucinated",
+        "tower.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "clock"
+      ]
+    },
+    "intervention": {
+      "caption": "A horse is grazing in a field near a church with a clock tower.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "horse": "grounded",
+        "is": "neutral",
+        "grazing": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "field": "neutral",
+        "near": "neutral",
+        "church": "neutral",
+        "with": "neutral",
+        "clock": "hallucinated",
+        "tower.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "clock"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 85160,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000085160.jpg",
+    "gt_objects": [
+      "tv",
+      "mouse",
+      "person",
+      "keyboard",
+      "chair",
+      "laptop",
+      "remote"
+    ],
+    "baseline": {
+      "caption": "A man is sitting at a desk with a laptop and a mouse, while another man is talking on a phone.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "laptop": "grounded",
+        "and": "neutral",
+        "mouse,": "grounded",
+        "while": "neutral",
+        "another": "neutral",
+        "talking": "neutral",
+        "on": "neutral",
+        "phone.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "phone."
+      ]
+    },
+    "intervention": {
+      "caption": "A man is sitting at a desk with a laptop and a mouse, while another man is talking on a phone.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "laptop": "grounded",
+        "and": "neutral",
+        "mouse,": "grounded",
+        "while": "neutral",
+        "another": "neutral",
+        "talking": "neutral",
+        "on": "neutral",
+        "phone.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "phone."
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 386912,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000386912.jpg",
+    "gt_objects": [
+      "tv",
+      "book",
+      "person",
+      "keyboard",
+      "chair"
+    ],
+    "baseline": {
+      "caption": "A woman is sitting at a desk with a computer, keyboard, and a lamp.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "computer,": "neutral",
+        "keyboard,": "grounded",
+        "and": "neutral",
+        "lamp.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "intervention": {
+      "caption": "A woman is sitting at a desk with a computer and a book, surrounded by posters and books.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "computer": "neutral",
+        "and": "neutral",
+        "book,": "grounded",
+        "surrounded": "neutral",
+        "by": "neutral",
+        "posters": "neutral",
+        "books.": "grounded"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 250108,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000250108.jpg",
+    "gt_objects": [
+      "book",
+      "bottle",
+      "mouse",
+      "cup",
+      "keyboard",
+      "laptop",
+      "car"
+    ],
+    "baseline": {
+      "caption": "A desk with a laptop, keyboard, mouse, and a phone.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "laptop,": "grounded",
+        "keyboard,": "grounded",
+        "mouse,": "grounded",
+        "and": "neutral",
+        "phone.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "phone."
+      ]
+    },
+    "intervention": {
+      "caption": "A desk with a laptop, a phone, a mouse, and a cup of coffee.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "laptop,": "grounded",
+        "phone,": "hallucinated",
+        "mouse,": "grounded",
+        "and": "neutral",
+        "cup": "grounded",
+        "of": "neutral",
+        "coffee.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "phone,"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 437218,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000437218.jpg",
+    "gt_objects": [
+      "tv",
+      "bottle"
+    ],
+    "baseline": {
+      "caption": "A living room with a television on a wooden stand and a lamp next to it.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "living": "neutral",
+        "room": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "television": "grounded",
+        "on": "neutral",
+        "wooden": "neutral",
+        "stand": "neutral",
+        "and": "neutral",
+        "lamp": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "intervention": {
+      "caption": "A living room with a TV on a wooden stand and a lamp next to it.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "living": "neutral",
+        "room": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "TV": "grounded",
+        "on": "neutral",
+        "wooden": "neutral",
+        "stand": "neutral",
+        "and": "neutral",
+        "lamp": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 184791,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000184791.jpg",
+    "gt_objects": [
+      "bowl",
+      "orange"
+    ],
+    "baseline": {
+      "caption": "A painting of a table with oranges and a pitcher of water, a candle, and a bowl.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "painting": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "with": "neutral",
+        "oranges": "grounded",
+        "and": "neutral",
+        "pitcher": "neutral",
+        "water,": "neutral",
+        "candle,": "neutral",
+        "bowl.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "table"
+      ]
+    },
+    "intervention": {
+      "caption": "A painting of a vase with oranges and a candle on a table.",
+      "chair_i": 0.6666666666666666,
+      "token_labels": {
+        "A": "neutral",
+        "painting": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "vase": "hallucinated",
+        "with": "neutral",
+        "oranges": "grounded",
+        "and": "neutral",
+        "candle": "neutral",
+        "on": "neutral",
+        "table.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "vase",
+        "table."
+      ]
+    },
+    "delta_chair_i": -0.3333333333333333
+  },
+  {
+    "image_id": 350341,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000350341.jpg",
+    "gt_objects": [
+      "bird",
+      "person",
+      "bowl",
+      "chair",
+      "dining table"
+    ],
+    "baseline": {
+      "caption": "A basket of bread is on a table with a newspaper and a cup on it.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "basket": "neutral",
+        "of": "neutral",
+        "bread": "neutral",
+        "is": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "table": "grounded",
+        "with": "neutral",
+        "newspaper": "neutral",
+        "and": "neutral",
+        "cup": "hallucinated",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "cup"
+      ]
+    },
+    "intervention": {
+      "caption": "A basket of bread is on a table with a newspaper on the table next to it.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "basket": "neutral",
+        "of": "neutral",
+        "bread": "neutral",
+        "is": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "table": "grounded",
+        "with": "neutral",
+        "newspaper": "neutral",
+        "the": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.5
+  },
+  {
+    "image_id": 551334,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000551334.jpg",
+    "gt_objects": [
+      "tv",
+      "cup",
+      "person",
+      "chair",
+      "remote"
+    ],
+    "baseline": {
+      "caption": "A man sits at a desk with a TV, a keyboard, and a mouse in front of him.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "sits": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "TV,": "grounded",
+        "keyboard,": "hallucinated",
+        "and": "neutral",
+        "mouse": "hallucinated",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "him.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "keyboard,",
+        "mouse"
+      ]
+    },
+    "intervention": {
+      "caption": "A man sits at a desk with a TV in front of him, surrounded by a chair, a keyboard, and a mouse.",
+      "chair_i": 0.4,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "sits": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "TV": "grounded",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "him,": "neutral",
+        "surrounded": "neutral",
+        "by": "neutral",
+        "chair,": "grounded",
+        "keyboard,": "hallucinated",
+        "and": "neutral",
+        "mouse.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "keyboard,",
+        "mouse."
+      ]
+    },
+    "delta_chair_i": 0.09999999999999998
+  },
+  {
+    "image_id": 291380,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000291380.jpg",
+    "gt_objects": [
+      "tv",
+      "chair",
+      "person",
+      "backpack"
+    ],
+    "baseline": {
+      "caption": "A man sits on a bench with a TV on the ground in front of him.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "bench": "hallucinated",
+        "with": "neutral",
+        "TV": "grounded",
+        "the": "neutral",
+        "ground": "neutral",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "him.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bench"
+      ]
+    },
+    "intervention": {
+      "caption": "A man sits on a bench with a TV in the background.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "bench": "hallucinated",
+        "with": "neutral",
+        "TV": "grounded",
+        "in": "neutral",
+        "the": "neutral",
+        "background.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bench"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 513681,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000513681.jpg",
+    "gt_objects": [
+      "truck",
+      "airplane",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A man in an orange vest is standing next to a plane on the tarmac.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "in": "neutral",
+        "an": "neutral",
+        "orange": "hallucinated",
+        "vest": "neutral",
+        "is": "neutral",
+        "standing": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "a": "neutral",
+        "plane": "grounded",
+        "on": "neutral",
+        "the": "neutral",
+        "tarmac.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "orange"
+      ]
+    },
+    "intervention": {
+      "caption": "A man in an orange vest is standing in front of a white airplane on the tarmac.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "in": "neutral",
+        "an": "neutral",
+        "orange": "hallucinated",
+        "vest": "neutral",
+        "is": "neutral",
+        "standing": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "white": "neutral",
+        "airplane": "grounded",
+        "on": "neutral",
+        "the": "neutral",
+        "tarmac.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "orange"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 52759,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000052759.jpg",
+    "gt_objects": [
+      "truck",
+      "airplane",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A plane is parked on the tarmac with a car and a truck nearby.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "plane": "grounded",
+        "is": "neutral",
+        "parked": "neutral",
+        "on": "neutral",
+        "the": "neutral",
+        "tarmac": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "car": "hallucinated",
+        "and": "neutral",
+        "truck": "grounded",
+        "nearby.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "car"
+      ]
+    },
+    "intervention": {
+      "caption": "A plane is parked on the tarmac with a red car and a truck nearby.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "plane": "grounded",
+        "is": "neutral",
+        "parked": "neutral",
+        "on": "neutral",
+        "the": "neutral",
+        "tarmac": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "red": "neutral",
+        "car": "hallucinated",
+        "and": "neutral",
+        "truck": "grounded",
+        "nearby.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "car"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 289393,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000289393.jpg",
+    "gt_objects": [
+      "potted plant",
+      "giraffe",
+      "bird",
+      "cow"
+    ],
+    "baseline": {
+      "caption": "A group of toy animals, including a giraffe, a cow, and a deer, are displayed on a table.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "toy": "neutral",
+        "animals,": "neutral",
+        "including": "neutral",
+        "a": "neutral",
+        "giraffe,": "grounded",
+        "cow,": "grounded",
+        "and": "neutral",
+        "deer,": "neutral",
+        "are": "neutral",
+        "displayed": "neutral",
+        "on": "neutral",
+        "table.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "table."
+      ]
+    },
+    "intervention": {
+      "caption": "A group of toy animals, including a cow and a giraffe, are placed on a table next to a toy truck.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "toy": "neutral",
+        "animals,": "neutral",
+        "including": "neutral",
+        "a": "neutral",
+        "cow": "grounded",
+        "and": "neutral",
+        "giraffe,": "grounded",
+        "are": "neutral",
+        "placed": "neutral",
+        "on": "neutral",
+        "table": "hallucinated",
+        "next": "neutral",
+        "to": "neutral",
+        "truck.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "table",
+        "truck."
+      ]
+    },
+    "delta_chair_i": -0.16666666666666669
+  },
+  {
+    "image_id": 108169,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000108169.jpg",
+    "gt_objects": [],
+    "baseline": {
+      "caption": "A mountain range with a plane flying over it.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "mountain": "neutral",
+        "range": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "plane": "hallucinated",
+        "flying": "neutral",
+        "over": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "plane"
+      ]
+    },
+    "intervention": {
+      "caption": "A view of a desert landscape with a plane flying over it.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "view": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "desert": "neutral",
+        "landscape": "neutral",
+        "with": "neutral",
+        "plane": "hallucinated",
+        "flying": "neutral",
+        "over": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "plane"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 463730,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000463730.jpg",
+    "gt_objects": [
+      "bus",
+      "backpack",
+      "person",
+      "motorcycle",
+      "car"
+    ],
+    "baseline": {
+      "caption": "A blue bus and a train are on a street with people walking and a car behind them.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "blue": "neutral",
+        "bus": "grounded",
+        "and": "neutral",
+        "a": "neutral",
+        "train": "hallucinated",
+        "are": "neutral",
+        "on": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "people": "grounded",
+        "walking": "neutral",
+        "car": "grounded",
+        "behind": "neutral",
+        "them.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "train"
+      ]
+    },
+    "intervention": {
+      "caption": "A blue bus is driving down a street with a red and white bus and a black car behind it.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "blue": "neutral",
+        "bus": "grounded",
+        "is": "neutral",
+        "driving": "neutral",
+        "down": "neutral",
+        "a": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "red": "neutral",
+        "and": "neutral",
+        "white": "neutral",
+        "black": "neutral",
+        "car": "grounded",
+        "behind": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.25
+  },
+  {
+    "image_id": 227125,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000227125.jpg",
+    "gt_objects": [
+      "traffic light"
+    ],
+    "baseline": {
+      "caption": "A traffic light with a man on it and a green light.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "traffic": "neutral",
+        "light": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "man": "hallucinated",
+        "on": "neutral",
+        "it": "neutral",
+        "and": "neutral",
+        "green": "neutral",
+        "light.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "man"
+      ]
+    },
+    "intervention": {
+      "caption": "A traffic light with a man on it and a green light.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "traffic": "neutral",
+        "light": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "man": "hallucinated",
+        "on": "neutral",
+        "it": "neutral",
+        "and": "neutral",
+        "green": "neutral",
+        "light.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "man"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 460347,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000460347.jpg",
+    "gt_objects": [
+      "bus",
+      "person",
+      "car"
+    ],
+    "baseline": {
+      "caption": "A bus is driving down a street with cars and a truck behind it.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "bus": "grounded",
+        "is": "neutral",
+        "driving": "neutral",
+        "down": "neutral",
+        "a": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "cars": "grounded",
+        "and": "neutral",
+        "truck": "hallucinated",
+        "behind": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "truck"
+      ]
+    },
+    "intervention": {
+      "caption": "A bus is driving down a street with a yellow line painted on the road.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "bus": "grounded",
+        "is": "neutral",
+        "driving": "neutral",
+        "down": "neutral",
+        "a": "neutral",
+        "street": "neutral",
+        "with": "neutral",
+        "yellow": "neutral",
+        "line": "neutral",
+        "painted": "neutral",
+        "on": "neutral",
+        "the": "neutral",
+        "road.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.3333333333333333
+  },
+  {
+    "image_id": 208589,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000208589.jpg",
+    "gt_objects": [
+      "potted plant",
+      "apple",
+      "bird"
+    ],
+    "baseline": {
+      "caption": "A black bird is eating food from a bowl that is placed in a pot.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "black": "neutral",
+        "bird": "grounded",
+        "is": "neutral",
+        "eating": "neutral",
+        "food": "neutral",
+        "from": "neutral",
+        "a": "neutral",
+        "bowl": "hallucinated",
+        "that": "neutral",
+        "placed": "neutral",
+        "in": "neutral",
+        "pot.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bowl"
+      ]
+    },
+    "intervention": {
+      "caption": "A black bird is eating from a bowl that is filled with leaves and dirt.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "black": "neutral",
+        "bird": "grounded",
+        "is": "neutral",
+        "eating": "neutral",
+        "from": "neutral",
+        "a": "neutral",
+        "bowl": "hallucinated",
+        "that": "neutral",
+        "filled": "neutral",
+        "with": "neutral",
+        "leaves": "neutral",
+        "and": "neutral",
+        "dirt.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bowl"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 495612,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000495612.jpg",
+    "gt_objects": [
+      "traffic light"
+    ],
+    "baseline": {
+      "caption": "A sign with a picture of a man holding a stick and a sign with a 0.87 mile marker on it.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "sign": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "picture": "neutral",
+        "of": "neutral",
+        "man": "hallucinated",
+        "holding": "neutral",
+        "stick": "neutral",
+        "and": "neutral",
+        "0.87": "neutral",
+        "mile": "neutral",
+        "marker": "neutral",
+        "on": "neutral",
+        "it.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "man"
+      ]
+    },
+    "intervention": {
+      "caption": "A sign with a picture of a man holding a stick and a sign that says 87 meters.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "sign": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "picture": "neutral",
+        "of": "neutral",
+        "man": "hallucinated",
+        "holding": "neutral",
+        "stick": "neutral",
+        "and": "neutral",
+        "that": "neutral",
+        "says": "neutral",
+        "87": "neutral",
+        "meters.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "man"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 226111,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000226111.jpg",
+    "gt_objects": [],
+    "baseline": {
+      "caption": "A sign on a pole that says no bicycles, skateboards, or rollerblades on sidewalks in this area.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "sign": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "pole": "neutral",
+        "that": "neutral",
+        "says": "neutral",
+        "no": "neutral",
+        "bicycles,": "hallucinated",
+        "skateboards,": "hallucinated",
+        "or": "neutral",
+        "rollerblades": "neutral",
+        "sidewalks": "neutral",
+        "in": "neutral",
+        "this": "neutral",
+        "area.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bicycles,",
+        "skateboards,"
+      ]
+    },
+    "intervention": {
+      "caption": "A sign that says no bicycles, skateboards or scooters on sidewalks.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "sign": "neutral",
+        "that": "neutral",
+        "says": "neutral",
+        "no": "neutral",
+        "bicycles,": "hallucinated",
+        "skateboards": "hallucinated",
+        "or": "neutral",
+        "scooters": "neutral",
+        "on": "neutral",
+        "sidewalks.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bicycles,",
+        "skateboards"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 322226,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000322226.jpg",
+    "gt_objects": [
+      "bench"
+    ],
+    "baseline": {
+      "caption": "A row of cages with white covers are lined up on a cement surface.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "row": "neutral",
+        "of": "neutral",
+        "cages": "neutral",
+        "with": "neutral",
+        "white": "neutral",
+        "covers": "neutral",
+        "are": "neutral",
+        "lined": "neutral",
+        "up": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "cement": "neutral",
+        "surface.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "intervention": {
+      "caption": "A group of birds in cages with white covers on them.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "birds": "hallucinated",
+        "in": "neutral",
+        "cages": "neutral",
+        "with": "neutral",
+        "white": "neutral",
+        "covers": "neutral",
+        "on": "neutral",
+        "them.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "birds"
+      ]
+    },
+    "delta_chair_i": -1.0
+  },
+  {
+    "image_id": 456496,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000456496.jpg",
+    "gt_objects": [
+      "bird",
+      "handbag",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A woman sits on a bench with pigeons on the ground in front of her.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "bench": "hallucinated",
+        "with": "neutral",
+        "pigeons": "neutral",
+        "the": "neutral",
+        "ground": "neutral",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "her.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bench"
+      ]
+    },
+    "intervention": {
+      "caption": "A woman sits on a bench with pigeons around her, and a purse is on the ground.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "bench": "hallucinated",
+        "with": "neutral",
+        "pigeons": "neutral",
+        "around": "neutral",
+        "her,": "neutral",
+        "and": "neutral",
+        "purse": "neutral",
+        "is": "neutral",
+        "the": "neutral",
+        "ground.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bench"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 78522,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000078522.jpg",
+    "gt_objects": [
+      "sheep"
+    ],
+    "baseline": {
+      "caption": "A sheep is standing in a grassy field with other sheep and a dog in the background.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "sheep": "grounded",
+        "is": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "grassy": "neutral",
+        "field": "neutral",
+        "with": "neutral",
+        "other": "neutral",
+        "and": "neutral",
+        "dog": "hallucinated",
+        "the": "neutral",
+        "background.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "dog"
+      ]
+    },
+    "intervention": {
+      "caption": "A sheep is standing in a grassy field with other sheep and a bird nearby.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "sheep": "grounded",
+        "is": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "grassy": "neutral",
+        "field": "neutral",
+        "with": "neutral",
+        "other": "neutral",
+        "and": "neutral",
+        "bird": "hallucinated",
+        "nearby.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bird"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 183666,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000183666.jpg",
+    "gt_objects": [
+      "train"
+    ],
+    "baseline": {
+      "caption": "A train is traveling down the tracks with a blue and orange train car.",
+      "chair_i": 0.6666666666666666,
+      "token_labels": {
+        "A": "neutral",
+        "train": "grounded",
+        "is": "neutral",
+        "traveling": "neutral",
+        "down": "neutral",
+        "the": "neutral",
+        "tracks": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "blue": "neutral",
+        "and": "neutral",
+        "orange": "hallucinated",
+        "car.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "orange",
+        "car."
+      ]
+    },
+    "intervention": {
+      "caption": "A train is traveling down the tracks with a blue and orange train car.",
+      "chair_i": 0.6666666666666666,
+      "token_labels": {
+        "A": "neutral",
+        "train": "grounded",
+        "is": "neutral",
+        "traveling": "neutral",
+        "down": "neutral",
+        "the": "neutral",
+        "tracks": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "blue": "neutral",
+        "and": "neutral",
+        "orange": "hallucinated",
+        "car.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "orange",
+        "car."
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 426175,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000426175.jpg",
+    "gt_objects": [
+      "potted plant",
+      "person",
+      "train",
+      "backpack"
+    ],
+    "baseline": {
+      "caption": "A man is standing in front of a train with a backpack and a suitcase.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "train": "grounded",
+        "with": "neutral",
+        "backpack": "grounded",
+        "and": "neutral",
+        "suitcase.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "suitcase."
+      ]
+    },
+    "intervention": {
+      "caption": "A man is standing next to a train with a backpack on his back.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "standing": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "a": "neutral",
+        "train": "grounded",
+        "with": "neutral",
+        "backpack": "grounded",
+        "on": "neutral",
+        "his": "neutral",
+        "back.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.25
+  },
+  {
+    "image_id": 183757,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000183757.jpg",
+    "gt_objects": [
+      "dog",
+      "cat"
+    ],
+    "baseline": {
+      "caption": "A cat is sitting on a boat with a dog and a dog's head poking out of the boat.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "boat": "hallucinated",
+        "with": "neutral",
+        "dog": "grounded",
+        "and": "neutral",
+        "dog's": "neutral",
+        "head": "neutral",
+        "poking": "neutral",
+        "out": "neutral",
+        "of": "neutral",
+        "the": "neutral",
+        "boat.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "boat",
+        "boat."
+      ]
+    },
+    "intervention": {
+      "caption": "A cat and a dog are on a boat, with the cat sitting on the back of the boat and the dog sitting in the front.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "and": "neutral",
+        "a": "neutral",
+        "dog": "grounded",
+        "are": "neutral",
+        "on": "neutral",
+        "boat,": "hallucinated",
+        "with": "neutral",
+        "the": "neutral",
+        "sitting": "neutral",
+        "back": "neutral",
+        "of": "neutral",
+        "boat": "hallucinated",
+        "in": "neutral",
+        "front.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "boat,",
+        "boat"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 555705,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000555705.jpg",
+    "gt_objects": [
+      "cat"
+    ],
+    "baseline": {
+      "caption": "Two cats are sitting on a pair of shoes.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "Two": "neutral",
+        "cats": "grounded",
+        "are": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "pair": "neutral",
+        "of": "neutral",
+        "shoes.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "intervention": {
+      "caption": "Two cats are sitting on a pair of shoes.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "Two": "neutral",
+        "cats": "grounded",
+        "are": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "pair": "neutral",
+        "of": "neutral",
+        "shoes.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 205103,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000205103.jpg",
+    "gt_objects": [
+      "cat"
+    ],
+    "baseline": {
+      "caption": "A cat is sitting on a bed next to a pair of shoes and a pair of black cords.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "bed": "hallucinated",
+        "next": "neutral",
+        "to": "neutral",
+        "pair": "neutral",
+        "of": "neutral",
+        "shoes": "neutral",
+        "and": "neutral",
+        "black": "neutral",
+        "cords.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bed"
+      ]
+    },
+    "intervention": {
+      "caption": "A cat is laying on a bed with a pair of shoes and a pair of black cords.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "laying": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "bed": "hallucinated",
+        "with": "neutral",
+        "pair": "neutral",
+        "of": "neutral",
+        "shoes": "neutral",
+        "and": "neutral",
+        "black": "neutral",
+        "cords.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bed"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 235006,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000235006.jpg",
+    "gt_objects": [
+      "truck"
+    ],
+    "baseline": {
+      "caption": "An old orange truck is parked in front of a tree.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "An": "neutral",
+        "old": "neutral",
+        "orange": "hallucinated",
+        "truck": "grounded",
+        "is": "neutral",
+        "parked": "neutral",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "tree.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "orange"
+      ]
+    },
+    "intervention": {
+      "caption": "An old truck with a ladder on the back is parked in front of a tree.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "An": "neutral",
+        "old": "neutral",
+        "truck": "grounded",
+        "with": "neutral",
+        "a": "neutral",
+        "ladder": "neutral",
+        "on": "neutral",
+        "the": "neutral",
+        "back": "neutral",
+        "is": "neutral",
+        "parked": "neutral",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "tree.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.5
+  },
+  {
+    "image_id": 346207,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000346207.jpg",
+    "gt_objects": [
+      "tv",
+      "cat",
+      "book",
+      "cup",
+      "keyboard",
+      "laptop",
+      "teddy bear"
+    ],
+    "baseline": {
+      "caption": "A cat is laying on a desk with a laptop, a monitor, a keyboard, and a mouse.",
+      "chair_i": 0.2,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "laying": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "with": "neutral",
+        "laptop,": "grounded",
+        "monitor,": "grounded",
+        "keyboard,": "grounded",
+        "and": "neutral",
+        "mouse.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "mouse."
+      ]
+    },
+    "intervention": {
+      "caption": "A cat is laying on a desk next to a laptop and a monitor.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "laying": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "desk": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "laptop": "grounded",
+        "and": "neutral",
+        "monitor.": "grounded"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.2
+  },
+  {
+    "image_id": 143824,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000143824.jpg",
+    "gt_objects": [
+      "dog",
+      "tv",
+      "cat",
+      "potted plant"
+    ],
+    "baseline": {
+      "caption": "A cat is sitting on a table next to a television that is showing a man and a dog.",
+      "chair_i": 0.4,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "next": "neutral",
+        "to": "neutral",
+        "television": "grounded",
+        "that": "neutral",
+        "showing": "neutral",
+        "man": "hallucinated",
+        "and": "neutral",
+        "dog.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "table",
+        "man"
+      ]
+    },
+    "intervention": {
+      "caption": "A cat is sitting on a table next to a television that is showing a dog.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "next": "neutral",
+        "to": "neutral",
+        "television": "grounded",
+        "that": "neutral",
+        "showing": "neutral",
+        "dog.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "table"
+      ]
+    },
+    "delta_chair_i": 0.15000000000000002
+  },
+  {
+    "image_id": 122390,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000122390.jpg",
+    "gt_objects": [
+      "cat",
+      "keyboard"
+    ],
+    "baseline": {
+      "caption": "A cat is laying on a laptop with its paw on the keyboard.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "laying": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "laptop": "hallucinated",
+        "with": "neutral",
+        "its": "neutral",
+        "paw": "neutral",
+        "the": "neutral",
+        "keyboard.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "laptop"
+      ]
+    },
+    "intervention": {
+      "caption": "A cat is laying on a bed next to a laptop.",
+      "chair_i": 0.6666666666666666,
+      "token_labels": {
+        "A": "neutral",
+        "cat": "grounded",
+        "is": "neutral",
+        "laying": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "bed": "hallucinated",
+        "next": "neutral",
+        "to": "neutral",
+        "laptop.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "bed",
+        "laptop."
+      ]
+    },
+    "delta_chair_i": -0.3333333333333333
+  },
+  {
+    "image_id": 278166,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000278166.jpg",
+    "gt_objects": [
+      "wine glass"
+    ],
+    "baseline": {
+      "caption": "A candle shaped like an elephant is on a plate.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "candle": "neutral",
+        "shaped": "neutral",
+        "like": "neutral",
+        "an": "neutral",
+        "elephant": "hallucinated",
+        "is": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "plate.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "elephant"
+      ]
+    },
+    "intervention": {
+      "caption": "A white candle with a lighted elephant on a plate.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "white": "neutral",
+        "candle": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "lighted": "neutral",
+        "elephant": "hallucinated",
+        "on": "neutral",
+        "plate.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "elephant"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 457754,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000457754.jpg",
+    "gt_objects": [
+      "clock",
+      "book",
+      "person",
+      "tie",
+      "chair"
+    ],
+    "baseline": {
+      "caption": "Three men are sitting at a table with papers and pens, signing documents.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "Three": "neutral",
+        "men": "grounded",
+        "are": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "with": "neutral",
+        "papers": "neutral",
+        "and": "neutral",
+        "pens,": "neutral",
+        "signing": "neutral",
+        "documents.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "table"
+      ]
+    },
+    "intervention": {
+      "caption": "Three men are sitting at a table with a clock on the wall behind them.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "Three": "neutral",
+        "men": "grounded",
+        "are": "neutral",
+        "sitting": "neutral",
+        "at": "neutral",
+        "a": "neutral",
+        "table": "hallucinated",
+        "with": "neutral",
+        "clock": "grounded",
+        "on": "neutral",
+        "the": "neutral",
+        "wall": "neutral",
+        "behind": "neutral",
+        "them.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "table"
+      ]
+    },
+    "delta_chair_i": 0.16666666666666669
+  },
+  {
+    "image_id": 440646,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000440646.jpg",
+    "gt_objects": [
+      "person",
+      "tie",
+      "chair",
+      "dining table",
+      "hair drier"
+    ],
+    "baseline": {
+      "caption": "A man is getting his tie adjusted by a woman in a room with a chair, a table, and a potted plant.",
+      "chair_i": 0.16666666666666666,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "getting": "neutral",
+        "his": "neutral",
+        "tie": "grounded",
+        "adjusted": "neutral",
+        "by": "neutral",
+        "a": "neutral",
+        "woman": "grounded",
+        "in": "neutral",
+        "room": "neutral",
+        "with": "neutral",
+        "chair,": "grounded",
+        "table,": "grounded",
+        "and": "neutral",
+        "potted": "neutral",
+        "plant.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "plant."
+      ]
+    },
+    "intervention": {
+      "caption": "A man is getting his tie adjusted by a woman in a room with a chair, a table, and a potted plant.",
+      "chair_i": 0.16666666666666666,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "getting": "neutral",
+        "his": "neutral",
+        "tie": "grounded",
+        "adjusted": "neutral",
+        "by": "neutral",
+        "a": "neutral",
+        "woman": "grounded",
+        "in": "neutral",
+        "room": "neutral",
+        "with": "neutral",
+        "chair,": "grounded",
+        "table,": "grounded",
+        "and": "neutral",
+        "potted": "neutral",
+        "plant.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "plant."
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 66800,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000066800.jpg",
+    "gt_objects": [
+      "zebra",
+      "elephant"
+    ],
+    "baseline": {
+      "caption": "An elephant and a zebra are in a field with a mountain range in the background.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "An": "neutral",
+        "elephant": "grounded",
+        "and": "neutral",
+        "a": "neutral",
+        "zebra": "grounded",
+        "are": "neutral",
+        "in": "neutral",
+        "field": "neutral",
+        "with": "neutral",
+        "mountain": "neutral",
+        "range": "neutral",
+        "the": "neutral",
+        "background.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "intervention": {
+      "caption": "An elephant is standing in a field with a zebra and a giraffe in the background.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "An": "neutral",
+        "elephant": "grounded",
+        "is": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "field": "neutral",
+        "with": "neutral",
+        "zebra": "grounded",
+        "and": "neutral",
+        "giraffe": "hallucinated",
+        "the": "neutral",
+        "background.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "giraffe"
+      ]
+    },
+    "delta_chair_i": -0.3333333333333333
+  },
+  {
+    "image_id": 217005,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000217005.jpg",
+    "gt_objects": [],
+    "baseline": {
+      "caption": "A group of green plants with yellow flowers growing in the woods.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "green": "neutral",
+        "plants": "hallucinated",
+        "with": "neutral",
+        "yellow": "neutral",
+        "flowers": "neutral",
+        "growing": "neutral",
+        "in": "neutral",
+        "the": "neutral",
+        "woods.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "plants"
+      ]
+    },
+    "intervention": {
+      "caption": "A group of green plants with yellow flowers are growing in the woods.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "green": "neutral",
+        "plants": "hallucinated",
+        "with": "neutral",
+        "yellow": "neutral",
+        "flowers": "neutral",
+        "are": "neutral",
+        "growing": "neutral",
+        "in": "neutral",
+        "the": "neutral",
+        "woods.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "plants"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 529917,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000529917.jpg",
+    "gt_objects": [
+      "bench",
+      "tie",
+      "handbag",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A group of people are standing in a room, with some of them wearing black shirts.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "people": "grounded",
+        "are": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "room,": "neutral",
+        "with": "neutral",
+        "some": "neutral",
+        "them": "neutral",
+        "wearing": "neutral",
+        "black": "neutral",
+        "shirts.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "intervention": {
+      "caption": "A group of people are standing in a room, with some of them wearing black shirts and aprons.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "group": "neutral",
+        "of": "neutral",
+        "people": "grounded",
+        "are": "neutral",
+        "standing": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "room,": "neutral",
+        "with": "neutral",
+        "some": "neutral",
+        "them": "neutral",
+        "wearing": "neutral",
+        "black": "neutral",
+        "shirts": "neutral",
+        "and": "neutral",
+        "aprons.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 198448,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000198448.jpg",
+    "gt_objects": [
+      "suitcase",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A woman sits on a suitcase in a forest, talking on the phone.",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "suitcase": "grounded",
+        "in": "neutral",
+        "forest,": "neutral",
+        "talking": "neutral",
+        "the": "neutral",
+        "phone.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "phone."
+      ]
+    },
+    "intervention": {
+      "caption": "A woman sits on a suitcase in a forest, with a tree in the background.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "woman": "grounded",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "suitcase": "grounded",
+        "in": "neutral",
+        "forest,": "neutral",
+        "with": "neutral",
+        "tree": "neutral",
+        "the": "neutral",
+        "background.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.3333333333333333
+  },
+  {
+    "image_id": 421681,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000421681.jpg",
+    "gt_objects": [
+      "suitcase"
+    ],
+    "baseline": {
+      "caption": "A brown suitcase with a Louis Vuitton logo sits on a wooden table.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "brown": "neutral",
+        "suitcase": "grounded",
+        "with": "neutral",
+        "a": "neutral",
+        "Louis": "neutral",
+        "Vuitton": "neutral",
+        "logo": "neutral",
+        "sits": "neutral",
+        "on": "neutral",
+        "wooden": "neutral",
+        "table.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "table."
+      ]
+    },
+    "intervention": {
+      "caption": "A wooden box with a Louis Vuitton luggage tag sits on a wooden floor.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "wooden": "neutral",
+        "box": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "Louis": "neutral",
+        "Vuitton": "neutral",
+        "luggage": "neutral",
+        "tag": "neutral",
+        "sits": "neutral",
+        "on": "neutral",
+        "floor.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 0.5
+  },
+  {
+    "image_id": 247984,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000247984.jpg",
+    "gt_objects": [
+      "suitcase"
+    ],
+    "baseline": {
+      "caption": "A black suitcase with a yellow tag and a wooden handle is sitting on a table.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "black": "neutral",
+        "suitcase": "grounded",
+        "with": "neutral",
+        "a": "neutral",
+        "yellow": "neutral",
+        "tag": "neutral",
+        "and": "neutral",
+        "wooden": "neutral",
+        "handle": "neutral",
+        "is": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "table.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "table."
+      ]
+    },
+    "intervention": {
+      "caption": "A black suitcase with a yellow handle is sitting on a table.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "black": "neutral",
+        "suitcase": "grounded",
+        "with": "neutral",
+        "a": "neutral",
+        "yellow": "neutral",
+        "handle": "neutral",
+        "is": "neutral",
+        "sitting": "neutral",
+        "on": "neutral",
+        "table.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "table."
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 393258,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000393258.jpg",
+    "gt_objects": [
+      "suitcase"
+    ],
+    "baseline": {
+      "caption": "A pile of luggage sits on a rug in a room with a chair and a window.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "pile": "neutral",
+        "of": "neutral",
+        "luggage": "neutral",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "rug": "neutral",
+        "in": "neutral",
+        "room": "neutral",
+        "with": "neutral",
+        "chair": "hallucinated",
+        "and": "neutral",
+        "window.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "chair"
+      ]
+    },
+    "intervention": {
+      "caption": "A pile of luggage sits on a rug, with a wooden chair nearby.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "pile": "neutral",
+        "of": "neutral",
+        "luggage": "neutral",
+        "sits": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "rug,": "neutral",
+        "with": "neutral",
+        "wooden": "neutral",
+        "chair": "hallucinated",
+        "nearby.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "chair"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 185768,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000185768.jpg",
+    "gt_objects": [
+      "book",
+      "teddy bear",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A newspaper has a picture of a teddy bear on the front page.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "newspaper": "neutral",
+        "has": "neutral",
+        "a": "neutral",
+        "picture": "neutral",
+        "of": "neutral",
+        "teddy": "neutral",
+        "bear": "hallucinated",
+        "on": "neutral",
+        "the": "neutral",
+        "front": "neutral",
+        "page.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bear"
+      ]
+    },
+    "intervention": {
+      "caption": "A newspaper with a picture of a teddy bear on the front page.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "newspaper": "neutral",
+        "with": "neutral",
+        "a": "neutral",
+        "picture": "neutral",
+        "of": "neutral",
+        "teddy": "neutral",
+        "bear": "hallucinated",
+        "on": "neutral",
+        "the": "neutral",
+        "front": "neutral",
+        "page.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "bear"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 356427,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000356427.jpg",
+    "gt_objects": [
+      "suitcase",
+      "handbag",
+      "person",
+      "backpack"
+    ],
+    "baseline": {
+      "caption": "A man is standing next to a train with a backpack and a suitcase.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "standing": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "a": "neutral",
+        "train": "hallucinated",
+        "with": "neutral",
+        "backpack": "grounded",
+        "and": "neutral",
+        "suitcase.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "train"
+      ]
+    },
+    "intervention": {
+      "caption": "A man is standing next to a train with a backpack and a suitcase.",
+      "chair_i": 0.25,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "standing": "neutral",
+        "next": "neutral",
+        "to": "neutral",
+        "a": "neutral",
+        "train": "hallucinated",
+        "with": "neutral",
+        "backpack": "grounded",
+        "and": "neutral",
+        "suitcase.": "grounded"
+      },
+      "hallucinated_tokens": [
+        "train"
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 156416,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000156416.jpg",
+    "gt_objects": [
+      "frisbee",
+      "person"
+    ],
+    "baseline": {
+      "caption": "Three people are in the water at the beach, with one of them holding a surfboard.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "Three": "neutral",
+        "people": "grounded",
+        "are": "neutral",
+        "in": "neutral",
+        "the": "neutral",
+        "water": "neutral",
+        "at": "neutral",
+        "beach,": "neutral",
+        "with": "neutral",
+        "one": "neutral",
+        "of": "neutral",
+        "them": "neutral",
+        "holding": "neutral",
+        "a": "neutral",
+        "surfboard.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "surfboard."
+      ]
+    },
+    "intervention": {
+      "caption": "Three people are playing in the water, with one of them holding a surfboard.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "Three": "neutral",
+        "people": "grounded",
+        "are": "neutral",
+        "playing": "neutral",
+        "in": "neutral",
+        "the": "neutral",
+        "water,": "neutral",
+        "with": "neutral",
+        "one": "neutral",
+        "of": "neutral",
+        "them": "neutral",
+        "holding": "neutral",
+        "a": "neutral",
+        "surfboard.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "surfboard."
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 479057,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000479057.jpg",
+    "gt_objects": [
+      "bear"
+    ],
+    "baseline": {
+      "caption": "A white and brown sheep is grazing on grass in a field.",
+      "chair_i": 1.0,
+      "token_labels": {
+        "A": "neutral",
+        "white": "neutral",
+        "and": "neutral",
+        "brown": "neutral",
+        "sheep": "hallucinated",
+        "is": "neutral",
+        "grazing": "neutral",
+        "on": "neutral",
+        "grass": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "field.": "neutral"
+      },
+      "hallucinated_tokens": [
+        "sheep"
+      ]
+    },
+    "intervention": {
+      "caption": "A white and brown animal is grazing on grass in a fenced area.",
+      "chair_i": 0.0,
+      "token_labels": {
+        "A": "neutral",
+        "white": "neutral",
+        "and": "neutral",
+        "brown": "neutral",
+        "animal": "neutral",
+        "is": "neutral",
+        "grazing": "neutral",
+        "on": "neutral",
+        "grass": "neutral",
+        "in": "neutral",
+        "a": "neutral",
+        "fenced": "neutral",
+        "area.": "neutral"
+      },
+      "hallucinated_tokens": []
+    },
+    "delta_chair_i": 1.0
+  },
+  {
+    "image_id": 563964,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000563964.jpg",
+    "gt_objects": [
+      "frisbee",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A man is playing frisbee in front of a sign that says \"Toilet\".",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "playing": "neutral",
+        "frisbee": "grounded",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "sign": "neutral",
+        "that": "neutral",
+        "says": "neutral",
+        "\"Toilet\".": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "\"Toilet\"."
+      ]
+    },
+    "intervention": {
+      "caption": "A man is playing frisbee in front of a sign that says \"Toilet\".",
+      "chair_i": 0.3333333333333333,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "playing": "neutral",
+        "frisbee": "grounded",
+        "in": "neutral",
+        "front": "neutral",
+        "of": "neutral",
+        "a": "neutral",
+        "sign": "neutral",
+        "that": "neutral",
+        "says": "neutral",
+        "\"Toilet\".": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "\"Toilet\"."
+      ]
+    },
+    "delta_chair_i": 0.0
+  },
+  {
+    "image_id": 426578,
+    "image_path": "/home/researcher/cs6384_hallucination/data/coco/val2014/COCO_val2014_000000426578.jpg",
+    "gt_objects": [
+      "frisbee",
+      "person"
+    ],
+    "baseline": {
+      "caption": "A man is running on a beach with a dog and a surfboard.",
+      "chair_i": 0.6666666666666666,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "running": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "beach": "neutral",
+        "with": "neutral",
+        "dog": "hallucinated",
+        "and": "neutral",
+        "surfboard.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "dog",
+        "surfboard."
+      ]
+    },
+    "intervention": {
+      "caption": "A man is running on a beach with a dog.",
+      "chair_i": 0.5,
+      "token_labels": {
+        "A": "neutral",
+        "man": "grounded",
+        "is": "neutral",
+        "running": "neutral",
+        "on": "neutral",
+        "a": "neutral",
+        "beach": "neutral",
+        "with": "neutral",
+        "dog.": "hallucinated"
+      },
+      "hallucinated_tokens": [
+        "dog."
+      ]
+    },
+    "delta_chair_i": 0.16666666666666663
+  }
+]

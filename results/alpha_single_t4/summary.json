@@ -1,0 +1,23 @@
+{
+  "rows": [
+    {
+      "alpha": 0.3,
+      "n_images": 500,
+      "baseline_chair_i": 0.06966666666666667,
+      "intervention_chair_i": 0.060533333333333335,
+      "baseline_chair_s": 0.138,
+      "intervention_chair_s": 0.12,
+      "fluency_f1_grounded": 0.9827044113882734,
+      "n_grounded_for_fluency": 431,
+      "n_fixed": 20,
+      "n_broken": 11,
+      "targets": [
+        4
+      ]
+    }
+  ],
+  "targets": [
+    4
+  ],
+  "target_source": "targets_override=[4]"
+}

@@ -1,0 +1,37 @@
+{
+  "results\\unified_primitive\\conds\\probe_conditional.json": {
+    "n_images": 500,
+    "baseline_chair_i": 0.06913333333333332,
+    "intervention_chair_i": 0.05843333333333333,
+    "delta_chair_i_abs": -0.010699999999999994,
+    "delta_chair_i_abs_ci95": [
+      -0.02253416666666666,
+      0.0003691666666666654
+    ],
+    "delta_chair_i_rel_pct": -15.47733847637415,
+    "delta_chair_i_rel_ci95_pct": [
+      -29.15985484048021,
+      0.48985745824903265
+    ],
+    "baseline_chair_s": 0.142,
+    "intervention_chair_s": 0.118,
+    "delta_chair_s_abs": -0.023999999999999994,
+    "delta_chair_s_abs_ci95": [
+      -0.046,
+      -0.0040000000000000036
+    ],
+    "delta_chair_s_rel_pct": -16.90140845070422,
+    "n_fixed": 20,
+    "n_fixed_ci95": [
+      12,
+      29
+    ],
+    "n_broken": 8,
+    "n_broken_ci95": [
+      3,
+      14
+    ],
+    "net_fix_minus_break": 12,
+    "mcnemar_p_two_sided": 0.03569813817739487
+  }
+}

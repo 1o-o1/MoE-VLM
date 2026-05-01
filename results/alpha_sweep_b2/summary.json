@@ -1,0 +1,61 @@
+{
+  "rows": [
+    {
+      "alpha": 0.5,
+      "n_images": 500,
+      "baseline_chair_i": 0.0697,
+      "intervention_chair_i": 0.055600000000000004,
+      "baseline_chair_s": 0.134,
+      "intervention_chair_s": 0.112,
+      "fluency_f1_grounded": 0.9788323439846964,
+      "n_grounded_for_fluency": 433,
+      "n_fixed": 19,
+      "n_broken": 8,
+      "targets": [
+        4,
+        47,
+        17
+      ]
+    },
+    {
+      "alpha": 0.7,
+      "n_images": 500,
+      "baseline_chair_i": 0.0697,
+      "intervention_chair_i": 0.06133333333333334,
+      "baseline_chair_s": 0.134,
+      "intervention_chair_s": 0.124,
+      "fluency_f1_grounded": 0.9824655298272676,
+      "n_grounded_for_fluency": 433,
+      "n_fixed": 13,
+      "n_broken": 8,
+      "targets": [
+        4,
+        47,
+        17
+      ]
+    },
+    {
+      "alpha": 1.0,
+      "n_images": 500,
+      "baseline_chair_i": 0.0697,
+      "intervention_chair_i": 0.0697,
+      "baseline_chair_s": 0.134,
+      "intervention_chair_s": 0.134,
+      "fluency_f1_grounded": 0.9999999687522994,
+      "n_grounded_for_fluency": 433,
+      "n_fixed": 0,
+      "n_broken": 0,
+      "targets": [
+        4,
+        47,
+        17
+      ]
+    }
+  ],
+  "targets": [
+    4,
+    47,
+    17
+  ],
+  "target_source": "ses_significant (fallback top-3)"
+}

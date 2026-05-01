@@ -1,0 +1,13 @@
+{
+  "auroc": 0.7812644208583295,
+  "auroc_cv_mean": 0.7227264181578903,
+  "auroc_cv_std": 0.0413666940802857,
+  "f1": 0.3,
+  "f1_default_thresh": 0.32323232323232326,
+  "threshold": 0.5698653161232904,
+  "accuracy": 0.7442922374429224,
+  "n_train": 876,
+  "n_test": 219,
+  "n_hallucinated": 109,
+  "n_grounded": 986
+}
