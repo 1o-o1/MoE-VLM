@@ -2,7 +2,7 @@
 
 A study of object hallucination in Mixture-of-Experts vision-language models (MoE-LLaVA-StableLM-1.6B-4e and MoE-LLaVA-Phi2-2.7B-4e). Linear probes on per-token gate vectors detect hallucination tokens at AUROC 0.781; bootstrap stability analysis identifies a small target set of experts; a soft α-scale intervention applied at inference time (α = 0.3) reduces CHAIR-i on COCO val2014 with fluency preserved. Authored by Sabbir Ahmed, UT Dallas, CS 6384, Spring 2026.
 
-## Headline numbers
+## Results 
 
 | Metric | Value | Source |
 |---|---|---|
@@ -33,7 +33,7 @@ results/     JSON sidecars, figures (PDF + PNG), HTML dashboards, demo video, sl
 - MME-Hallucination: 240 image-question pairs across existence, count, position, color subscores.
 - POPE: random / popular / adversarial splits with binary yes/no answer scoring.
 
-## Reproduce the headline number
+## Reproduce the experiments :
 
 ```bash
 # 1. Set up environment (Python 3.10+).
