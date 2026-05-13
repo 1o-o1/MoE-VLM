@@ -1,4 +1,4 @@
-# MoE-VLM — Routing-Based Probing and Soft α-Scale Intervention for Object Hallucination in MoE Vision-Language Models
+# Routing-Based Probing and Soft α-Scale Intervention for Object Hallucination in MoE Vision-Language Models
 
 A study of object hallucination in Mixture-of-Experts vision-language models (MoE-LLaVA-StableLM-1.6B-4e and MoE-LLaVA-Phi2-2.7B-4e). Linear probes on per-token gate vectors detect hallucination tokens at AUROC 0.781; bootstrap stability analysis identifies a small target set of experts; a soft α-scale intervention applied at inference time (α = 0.3) reduces CHAIR-i on COCO val2014 with fluency preserved.
 
